@@ -1,0 +1,4 @@
+# field F_32 = F_2[w]/(w^5 = 1*w^0 + 1*w^2), q = 2, m = 5, elements printed as logs of w (Z = zero)
+q-polynomials enumerated: 33554432 (= Q^m), admissible (|V| = theta, 0 not in V): 124, of which monomials with unit exponent: 124
+exact covers of F^* by admissible value sets (ordered by smallest element): 124; covers with a non-monomial member or != q-1 members: 0
+admissible f occurring in some cover: 124, non-monomial among them: 0  => lemma VERIFIED for (q,m) = (2,5)

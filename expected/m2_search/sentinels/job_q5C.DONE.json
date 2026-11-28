@@ -1,0 +1,10 @@
+{
+ "id": "job_q5C",
+ "exit_code": 0,
+ "wall_s": 40.9,
+ "oom_kills": 0,
+ "memory_peak_gb": 1.43,
+ "command": "cd code && <root>/.venv/bin/python runC_codeword.py 5 ../out/q5_C_codeword.json > ../out/q5_C_codeword.log 2>&1",
+ "ended_utc": "2026-11-27T22:44:17Z",
+ "cause": null
+}

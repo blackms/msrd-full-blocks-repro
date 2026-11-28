@@ -1,0 +1,1 @@
+{'q': 5, 'size': 4, 'runA_count': 150000, 'runA_sha256': '8bd1be19162550e7be4682f4b0891b8025fb94eb293fbbeb9bb887738e290613', 'runB_count': 150000, 'runB_sha256': '8bd1be19162550e7be4682f4b0891b8025fb94eb293fbbeb9bb887738e290613', 'equal': True, 'list_file': '../out/q5_4sets_through_B1.txt'}

@@ -1,0 +1,19 @@
+q=4: points/lines 273, Baer sublines 18564 (68 per line)  [8.3s]
+candidates compatible with B_0: 9216
+B_1 representatives: 3
+  B_1 rep 910: candidates for B_2: 7; ordered completions to t=4 blocks: 0  [8.4s]
+  B_1 rep 912: candidates for B_2: 7; ordered completions to t=4 blocks: 0  [8.4s]
+  B_1 rep 915: candidates for B_2: 7; ordered completions to t=4 blocks: 0  [8.4s]
+q=4, t=4: ordered completions (B_1..B_3) over B_1 representatives: 0  [8.4s]
+B_1 representatives: 9216
+q=4, t=4: ordered completions (B_1..B_3) over ALL B_1: 0  [25.8s]
+q=4, t=3: ordered completions (B_1..B_2) over ALL B_1: 64512  [24.2s]
+q=5: points/lines 651, Baer sublines 84630 (130 per line)  [123.5s]
+candidates compatible with B_0: 50000
+B_1 representatives: 4
+  B_1 rep 2520: candidates for B_2: 57; ordered completions to t=5 blocks: 0  [123.7s]
+  B_1 rep 2521: candidates for B_2: 57; ordered completions to t=5 blocks: 0  [123.7s]
+  B_1 rep 2522: candidates for B_2: 57; ordered completions to t=5 blocks: 0  [123.7s]
+  B_1 rep 2523: candidates for B_2: 57; ordered completions to t=5 blocks: 0  [123.8s]
+q=5, t=5: ordered completions (B_1..B_4) over B_1 representatives: 0  [123.8s]
+q=5, t=4: ordered completions (B_1..B_3) over B_1 representatives: 72  [154.7s]

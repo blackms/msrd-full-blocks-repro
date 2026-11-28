@@ -1,0 +1,13 @@
+(q,m,k) = (3,5,2): LRS_k(sigma = q) as an LRS code w.r.t. sigma' = q^4: a'' tested 29282, presentations 242
+(q,m,k) = (3,5,2): LRS_k(sigma = q) as an LRS code w.r.t. sigma' = q^2: a'' tested 29282, presentations 0
+(q,m,k) = (3,5,2): LRS_k(sigma = q) as an LRS code w.r.t. sigma' = q^3: a'' tested 29282, presentations 0
+(q,m,k) = (3,5,3): LRS_k(sigma = q) as an LRS code w.r.t. sigma' = q^4: a'' tested 29282, presentations 242
+(q,m,k) = (3,5,3): LRS_k(sigma = q) as an LRS code w.r.t. sigma' = q^2: a'' tested 29282, presentations 0
+(q,m,k) = (3,5,3): LRS_k(sigma = q) as an LRS code w.r.t. sigma' = q^3: a'' tested 29282, presentations 0
+(q,m,k) = (3,5,4): LRS_k(sigma = q) as an LRS code w.r.t. sigma' = q^4: a'' tested 29282, presentations 242
+(q,m,k) = (3,5,4): LRS_k(sigma = q) as an LRS code w.r.t. sigma' = q^2: a'' tested 29282, presentations 0
+(q,m,k) = (3,5,4): LRS_k(sigma = q) as an LRS code w.r.t. sigma' = q^3: a'' tested 29282, presentations 0
+(q,m,k) = (3,5,5): LRS_k(sigma = q) as an LRS code w.r.t. sigma' = q^4: a'' tested 29282, presentations 242
+(q,m,k) = (3,5,5): LRS_k(sigma = q) as an LRS code w.r.t. sigma' = q^2: a'' tested 29282, presentations 0
+(q,m,k) = (3,5,5): LRS_k(sigma = q) as an LRS code w.r.t. sigma' = q^3: a'' tested 29282, presentations 0
+<root>/.venv/bin/python code/lrs_s_classes.py  58.85s user 0.00s system 99% cpu 58.854 total

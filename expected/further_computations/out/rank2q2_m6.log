@@ -1,0 +1,6 @@
+# field F_64 = F_2[w]/(w^6 = 1*w^0 + 1*w^1), q = 2, m = 6, elements printed as logs of w (Z = zero)
+# s=1: classes of F tested 266305, classes in L: 2
+# s=1: pairs (F_i, beta F_j) 252, with f+g in L 124, systems (f,g) 0
+# s=5: classes of F tested 266305, classes in L: 2
+# s=5: pairs (F_i, beta F_j) 252, with f+g in L 124, systems (f,g) 0
+# profile (6,2), k = 4 over F_64 (q = 2): 0 normal forms (f,g)

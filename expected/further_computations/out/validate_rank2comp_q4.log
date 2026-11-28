@@ -1,0 +1,5 @@
+# field F_64 = F_2[w]/(w^6 = 1*w^0 + 1*w^1), q = 4, m = 3, elements printed as logs of w (Z = zero)
+# file ../out/sys_rank2comp_q4.txt: k = 4, t = 3, profile (2,3,3), N = 8
+projective points swept: 266305
+weight distribution (number of non-zero codewords): 5: 210483 6: 1993887 7: 7178913 8: 7393932
+minimum sum-rank distance d = 5, Singleton N-k+1 = 5, MSRD: YES

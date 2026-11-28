@@ -1,0 +1,9 @@
+search nodes (weight-admissible multisets containing a rank-2 block): 333291
+MSRD systems of dimension 3 over F_4 containing a rank-2 block, by profile (unordered multisets of blocks):
+   (2, 1) 30240
+   (2, 1, 1) 272160
+   (2, 2) 30240
+systems containing a rank-2 block whose F_4-span is a point: 0
+  representative (2, 1) N = 3 d_SR = 1 N-k+1 = 1 MSRD
+  representative (2, 1, 1) N = 4 d_SR = 2 N-k+1 = 2 MSRD
+  representative (2, 2) N = 4 d_SR = 2 N-k+1 = 2 MSRD

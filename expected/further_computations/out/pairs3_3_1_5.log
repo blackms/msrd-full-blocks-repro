@@ -1,0 +1,11 @@
+# field F_243 = F_3[w]/(w^5 = 2*w^0 + 1*w^1), q = 3, m = 5, elements printed as logs of w (Z = zero)
+# pairs3: two monomial blocks + points e1,e2 (ghost e3); samples K=96; part 0/1
+SOL s1=1 t1=4 s2=1 t2=4 nu=1 logb=161 normclass_b=1
+SOL s1=2 t1=3 s2=2 t2=3 nu=1 logb=215 normclass_b=1
+SOL s1=3 t1=2 s2=3 t2=2 nu=1 logb=233 normclass_b=1
+SOL s1=4 t1=1 s2=4 t2=1 nu=1 logb=239 normclass_b=1
+# candidates 17424, survivors of sample test 4, solutions 4
+
+real	0m0.007s
+user	0m0.007s
+sys	0m0.000s

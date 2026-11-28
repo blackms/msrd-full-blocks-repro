@@ -1,0 +1,13 @@
+certificate 1: block weights 3 + 1, points on the hyperplane 1, total 5 > 4: CONFIRMED
+certificate 2: block weights 2 + 2, points on the hyperplane 1, total 5 > 4: CONFIRMED
+certificate 3: block weights 2 + 2, points on the hyperplane 1, total 5 > 4: CONFIRMED
+certificate 4: block weights 2 + 2, points on the hyperplane 1, total 5 > 4: CONFIRMED
+certificate 5: block weights 3 + 1, points on the hyperplane 1, total 5 > 4: CONFIRMED
+certificate 6: block weights 2 + 2, points on the hyperplane 1, total 5 > 4: CONFIRMED
+certificate 7: block weights 2 + 2, points on the hyperplane 1, total 5 > 4: CONFIRMED
+certificate 8: block weights 2 + 2, points on the hyperplane 1, total 5 > 4: CONFIRMED
+certificate 9: block weights 3 + 1, points on the hyperplane 1, total 5 > 4: CONFIRMED
+certificate 10: block weights 2 + 2, points on the hyperplane 1, total 5 > 4: CONFIRMED
+certificate 11: block weights 2 + 2, points on the hyperplane 1, total 5 > 4: CONFIRMED
+certificate 12: block weights 3 + 1, points on the hyperplane 1, total 5 > 4: CONFIRMED
+# certificates 12, confirmed from the definition 12

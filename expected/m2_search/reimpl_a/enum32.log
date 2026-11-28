@@ -1,0 +1,9 @@
+2-dim F_3-subspaces of F_9^3: 11011
+spanning an F-line: 10920  time 11.2s
+blocks compatible with U_0: 3888
+ordered MSRD pairs (U_1,U_2) with U_0 fixed: 15552 (predicted 15552)
+solutions with non-triangle lines: 0
+distinct ordered (Pi_1,Pi_2): 486 (predicted 486); all blocks monomial y->a y^3 in triangle coords: True
+N(a_0 a_1 a_2) histogram (element -> count); -1 is 2 : {2: 15552}
+ordered pairs modulo F^*-scaling of each block: 972 ; unordered: 486
+total time 14.1s

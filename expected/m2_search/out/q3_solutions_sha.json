@@ -1,0 +1,10 @@
+{
+ "q": 3,
+ "size": 3,
+ "runA_count": 486,
+ "runA_sha256": "4bd0ba354b717cb0f456e56c822d85288ec0ba333988c115ded8cd4a8f31f28b",
+ "runB_count": 486,
+ "runB_sha256": "4bd0ba354b717cb0f456e56c822d85288ec0ba333988c115ded8cd4a8f31f28b",
+ "equal": true,
+ "list_file": "../out/q3_solutions_through_B1.txt"
+}

@@ -1,0 +1,284 @@
+part     what is compared                                                   produced                                       expected                                     status  
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+lemma    flock_checks A: flocks per pair of carriers, q=2,3,4,5,7,8,9       [["1","True"],["1","True"],["1","True"],[...   [["1","True"],["1","True"],["1","True...;... match   
+lemma    flock_checks A: log                                                7/7 lines (whole log)                          = stored flock_A.log                         match   
+lemma    flock_checks B: partitions, 9 pairs (q,m)                          [["1","True"],["1","True"],["1","True"],[...   [["1","True"],["1","True"],["1","True...;... match   
+lemma    flock_checks B: log (9 of 11 pairs)                                9/9 lines                                      = stored flock_B.log                         match   
+lemma    flock_checks C: Dickson identity, 7 pairs                          7/7 lines (whole log)                          = stored flock_C.log                         match   
+lemma    minor_checks: minor expansion, 9 pairs                             9/9 lines (whole log)                          = stored minor_checks.log                    match   
+lemma    check_L: covers / == norm classes / non-monomial, 7 pairs          [["1","True","0"],["1","True","0"],["1","...   [["1","True","0"],["1","True","0"],["...;... match   
+lemma    check_L: log, (3,2) (4,2) (5,2) (7,2) (2,3) (3,3) (2,4)            8/8 lines (whole log)                          = stored L_small.log                         match   
+lemma    check_L: covers / == norm classes / non-monomial, (8,2) (9,2) (... [["1","True","0"],["1","True","0"],["1","...   [["1","True","0"],["1","True","0"],["...;... match   
+lemma    check_L: log, (8,2) (9,2) (4,3) (2,5)                              4/4 lines                                      = stored L_big.log                           match   
+lemma    check_GF: Lemma D, lift, minors, girth                             25/25 lines (whole log)                        = stored check_GF.log                        match   
+lemma    dim2_lemma_free: exact covers, 9 pairs                             ["1","1","1","1","1","1","1","1","1"]          ["1","1","1","1","1","1","1","1","1"]; in... match   
+lemma    dim2_lemma_free: log                                               45/45 lines (whole log)                        = stored dim2_lemma_free.log                 match   
+lemma    independent program lemmaL: verdict, 14 pairs                      ["LEMMA L HOLDS at this (q,m)","LEMMA L H...   ["LEMMA L HOLDS at this (q,m)","LEMMA...     match   
+lemma    check_L (3,4): normalised scattered g / non-monomial                                                                                                           not run 
+lemma    check_L: log, all six large pairs incl. (5,3), (3,4)                                                                                                           not run 
+lemma    flock_checks B: log, all 11 pairs                                                                                                                              not run 
+lemma    independent program lemmaL (2,6)                                                                                                                               not run 
+m=2      q=3 program A: N_j (valid j-sets through B_1)                      {"1":1,"2":972,"3":486}                        {"1":1,"2":972,"3":486}; = stored q3_A_fu... match   
+m=2      q=3 program A: whole summary (N, maximal, 64-bit hashes)           {"N":{"1":1,"2":972,"3":486},"Q":9,"W":1,...   = stored q3_A_full.json                      match   
+m=2      q=3 A vs B: nodes                                                  1459                                           1459; = stored q3_summary.json               match   
+m=2      q=3 A vs B: N_j, maximal sets and multiset hashes equal            true                                           true; = stored q3_summary.json               match   
+m=2      q=3 A vs B: whole comparison file                                  {"N":{"1":1,"2":972,"3":486},"admissible_...   = stored q3_summary.json                     match   
+m=2      q=3 canonical list of 3-sets: sha256 from A                        4bd0ba354b717cb0f456e56c822d85288ec0ba333...   4bd0ba354b717cb0f456e56c822d85288ec0b...;... match   
+m=2      q=3 canonical list of 3-sets: sha256 from B                        4bd0ba354b717cb0f456e56c822d85288ec0ba333...   4bd0ba354b717cb0f456e56c822d85288ec0b...;... match   
+m=2      q=3 canonical list: number of sets                                 486                                            486; = stored q3_solutions_sha.json          match   
+m=2      q=3 program C (codeword level): c_j                                {"2":1,"3":1}                                  {"2":1,"3":1}; = stored q3_C_codeword.json   match   
+m=2      q=3 program C: block-extension tests                               8190                                           8190; = stored q3_C_codeword.json            match   
+m=2      q=3 program C: codeword-valid B_2                                  972                                            972; = stored q3_C_codeword.json             match   
+m=2      q=4 program A: N_j (valid j-sets through B_1)                      {"1":1,"2":9216,"3":32256}                     {"1":1,"2":9216,"3":32256}; = stored q4_A... match   
+m=2      q=4 program A: whole summary (N, maximal, 64-bit hashes)           {"N":{"1":1,"2":9216,"3":32256},"Q":16,"W...   = stored q4_A_full.json                      match   
+m=2      q=4 A vs B: nodes                                                  41473                                          41473; = stored q4_summary.json              match   
+m=2      q=4 A vs B: N_j, maximal sets and multiset hashes equal            true                                           true; = stored q4_summary.json               match   
+m=2      q=4 A vs B: whole comparison file                                  {"N":{"1":1,"2":9216,"3":32256},"admissib...   = stored q4_summary.json                     match   
+m=2      q=4 canonical list of 3-sets: sha256 from A                        e9cbe6e511890e6bd4dd4eade78c140d461359080...   e9cbe6e511890e6bd4dd4eade78c140d46135...;... match   
+m=2      q=4 canonical list of 3-sets: sha256 from B                        e9cbe6e511890e6bd4dd4eade78c140d461359080...   e9cbe6e511890e6bd4dd4eade78c140d46135...;... match   
+m=2      q=4 canonical list: number of sets                                 32256                                          32256; = stored q4_max_partials_sha.json     match   
+m=2      q=4 program C (codeword level): c_j                                {"2":1,"3":7}                                  {"2":1,"3":7}; = stored q4_C_codeword.json   match   
+m=2      q=4 program C: block-extension tests                               167076                                         167076; = stored q4_C_codeword.json          match   
+m=2      q=4 program C: codeword-valid B_2                                  9216                                           9216; = stored q4_C_codeword.json            match   
+m=2      q=5 program A: N_j (valid j-sets through B_1)                      {"1":1,"2":50000,"3":1425000,"4":150000}       {"1":1,"2":50000,"3":1425000,"4":150000};... match   
+m=2      q=5 program A: whole summary (N, maximal, 64-bit hashes)           {"N":{"1":1,"2":50000,"3":1425000,"4":150...   = stored q5_A_full.json                      match   
+m=2      q=5 A vs B: nodes                                                  1625001                                        1625001; = stored q5_summary.json            match   
+m=2      q=5 A vs B: N_j, maximal sets and multiset hashes equal            true                                           true; = stored q5_summary.json               match   
+m=2      q=5 A vs B: whole comparison file                                  {"N":{"1":1,"2":50000,"3":1425000,"4":150...   = stored q5_summary.json                     match   
+m=2      q=5 canonical list of 4-sets: sha256 from A                        8bd1be19162550e7be4682f4b0891b8025fb94eb2...   8bd1be19162550e7be4682f4b0891b8025fb9...;... match   
+m=2      q=5 canonical list of 4-sets: sha256 from B                        8bd1be19162550e7be4682f4b0891b8025fb94eb2...   8bd1be19162550e7be4682f4b0891b8025fb9...;... match   
+m=2      q=5 canonical list: number of sets                                 150000                                         150000; = stored q5_max_partials_sha.json    match   
+m=2      q=5 program C (codeword level): c_j                                {"2":1,"3":57,"4":9}                           {"2":1,"3":57,"4":9}; = stored q5_C_codew... match   
+m=2      q=5 program C: block-extension tests                               5754840                                        5754840; = stored q5_C_codeword.json         match   
+m=2      q=5 program C: codeword-valid B_2                                  50000                                          50000; = stored q5_C_codeword.json           match   
+m=2      list file q4_A_full.json.configs.txt: sha256 = stored file (not... 88e1e2b01eeffb45...                            88e1e2b01eeffb45...                          match   
+m=2      list file q4_maximal_partials_through_B1.txt: sha256 = stored f... e9cbe6e511890e6b...                            e9cbe6e511890e6b...                          match   
+m=2      list file q5_A_full.json.configs.txt: sha256 = stored file (not... ac7a5e67beb3f5a3...                            ac7a5e67beb3f5a3...                          match   
+m=2      list file q5_4sets_through_B1.txt: sha256 = stored file (not sh... 8bd1be19162550e7...                            8bd1be19162550e7...                          match   
+m=2      q=3 program B, orbit mode: c_j                                     {"2":1,"3":1}                                  {"2":1,"3":1}; = stored q3_B_orbit.json      match   
+m=2      q=3 program B, orbit mode: number of orbits                        1                                              1; = stored q3_B_orbit.json                  match   
+m=2      q=3 program B, orbit mode: N_2 = q^5(q-1)^2                        972                                            972; = stored q3_B_orbit.json                match   
+m=2      q=3 program B, orbit mode: implied N_j                             {"2":972,"3":486}                              = stored q3_B_orbit.json                     match   
+m=2      q=3 program A, same representative: c_j                            {"2":1,"3":1}                                  {"2":1,"3":1}; = stored q3_A_reps.json       match   
+m=2      q=3 program A, own first admissible subline: c_j                   {"2":1,"3":1}                                  {"2":1,"3":1}                                match   
+m=2      q=4 program B, orbit mode: c_j                                     {"2":1,"3":7}                                  {"2":1,"3":7}; = stored q4_B_orbit.json      match   
+m=2      q=4 program B, orbit mode: number of orbits                        1                                              1; = stored q4_B_orbit.json                  match   
+m=2      q=4 program B, orbit mode: N_2 = q^5(q-1)^2                        9216                                           9216; = stored q4_B_orbit.json               match   
+m=2      q=4 program B, orbit mode: implied N_j                             {"2":9216,"3":32256}                           = stored q4_B_orbit.json                     match   
+m=2      q=4 program A, same representative: c_j                            {"2":1,"3":7}                                  {"2":1,"3":7}; = stored q4_A_reps.json       match   
+m=2      q=4 program A, own first admissible subline: c_j                   {"2":1,"3":7}                                  {"2":1,"3":7}                                match   
+m=2      q=5 program B, orbit mode: c_j                                     {"2":1,"3":57,"4":9}                           {"2":1,"3":57,"4":9}; = stored q5_B_orbit... match   
+m=2      q=5 program B, orbit mode: number of orbits                        1                                              1; = stored q5_B_orbit.json                  match   
+m=2      q=5 program B, orbit mode: N_2 = q^5(q-1)^2                        50000                                          50000; = stored q5_B_orbit.json              match   
+m=2      q=5 program B, orbit mode: implied N_j                             {"2":50000,"3":1425000,"4":150000}             = stored q5_B_orbit.json                     match   
+m=2      q=5 program A, same representative: c_j                            {"2":1,"3":57,"4":9}                           {"2":1,"3":57,"4":9}; = stored q5_A_reps.... match   
+m=2      q=5 program A, own first admissible subline: c_j                   {"2":1,"3":57,"4":9}                           {"2":1,"3":57,"4":9}                         match   
+m=2      q=7 program B, orbit mode: c_j                                     {"2":1,"3":661,"4":400,"5":80,"6":20}          {"2":1,"3":661,"4":400,"5":80,"6":20}; = ... match   
+m=2      q=7 program B, orbit mode: number of orbits                        1                                              1; = stored q7_B_orbit.json                  match   
+m=2      q=7 program B, orbit mode: N_2 = q^5(q-1)^2                        605052                                         605052; = stored q7_B_orbit.json             match   
+m=2      q=7 program B, orbit mode: implied N_j                             {"2":605052,"3":199969686,"4":80673600,"5...   = stored q7_B_orbit.json                     match   
+m=2      q=7 program A, same representative: c_j                            {"2":1,"3":661,"4":400,"5":80,"6":20}          {"2":1,"3":661,"4":400,"5":80,"6":20}; = ... match   
+m=2      q=7 program A, own first admissible subline: c_j                   {"2":1,"3":661,"4":400,"5":80,"6":20}          {"2":1,"3":661,"4":400,"5":80,"6":20}; = ... match   
+m=2      q=8 program B, orbit mode: c_j                                     {"2":1,"3":1923,"4":1188,"5":270,"6":135,...   {"2":1,"3":1923,"4":1188,"5":270,"6":...;... match   
+m=2      q=8 program B, orbit mode: number of orbits                        1                                              1; = stored q8_B_orbit.json                  match   
+m=2      q=8 program B, orbit mode: N_2 = q^5(q-1)^2                        1605632                                        1605632; = stored q8_B_orbit.json            match   
+m=2      q=8 program B, orbit mode: implied N_j                             {"2":1605632,"3":1543815168,"4":635830272...   = stored q8_B_orbit.json                     match   
+m=2      q=8 program A, same representative: c_j                            {"2":1,"3":1923,"4":1188,"5":270,"6":135,...   {"2":1,"3":1923,"4":1188,"5":270,"6":...;... match   
+m=2      q=8 program A, own first admissible subline: c_j                   {"2":1,"3":1923,"4":1188,"5":270,"6":135,...   {"2":1,"3":1923,"4":1188,"5":270,"6":...;... match   
+m=2      q=9 program B, orbit mode: c_j                                     {"2":1,"3":5557,"4":5595,"5":1825,"6":525...   {"2":1,"3":5557,"4":5595,"5":1825,"6"...;... match   
+m=2      q=9 program B, orbit mode: number of orbits                        1                                              1; = stored q9_B_orbit.json                  match   
+m=2      q=9 program B, orbit mode: N_2 = q^5(q-1)^2                        3779136                                        3779136; = stored q9_B_orbit.json            match   
+m=2      q=9 program B, orbit mode: implied N_j                             {"2":3779136,"3":10500329376,"4":70480886...   = stored q9_B_orbit.json                     match   
+m=2      q=9 program A, same representative: c_j                            {"2":1,"3":5557,"4":5595,"5":1825,"6":525...   {"2":1,"3":5557,"4":5595,"5":1825,"6"...;... match   
+m=2      q=9 program A, own first admissible subline: c_j                   {"2":1,"3":5557,"4":5595,"5":1825,"6":525...   {"2":1,"3":5557,"4":5595,"5":1825,"6"...;... match   
+m=2      q=11 program B, orbit mode: c_j                                                                                                                                not run 
+m=2      q=11 program B, orbit mode: number of orbits                                                                                                                   not run 
+m=2      q=11 program B, orbit mode: N_2 = q^5(q-1)^2                                                                                                                   not run 
+m=2      q=11 program B, orbit mode: implied N_j                                                                                                                        not run 
+m=2      q=11 program A, same representative: c_j                                                                                                                       not run 
+m=2      q=11 program A, own first admissible subline: c_j                                                                                                              not run 
+m=2      q=3 classes: total number of systems                               442260                                         442260; = stored q3_classes.json             match   
+m=2      q=3 classes under PGL(3,9)                                         1                                              1; = stored q3_classes.json                  match   
+m=2      q=3 stabiliser in PGL(3,9)                                         96                                             96; = stored q3_classes.json                 match   
+m=2      q=3 stabiliser in PGammaL(3,9)                                     192                                            192; = stored q3_classes.json                match   
+m=2      q=3 characters (a_0,a_1,a_2,a_4)                                   {"0":28,"1":12,"2":48,"4":3}                   {"0":28,"1":12,"2":48,"4":3}; = stored q3... match   
+m=2      q=3 weight distribution of the 486 solutions                       ["{\"0\": 1, \"4\": 408, \"5\": 96, \"6\"...   ["{\"0\": 1, \"4\": 408, \"5\": 96, \...;... match   
+m=2      validation of the checker (Thm 6.18, perturbations, 2010 random... {"ALL_OK":true,"field_selfcheck":"ok (q =...   = stored validation.json                     match   
+m=2      self-test of the filter of program B                               {"3":{"all_equal":true,"random_nodes_chec...   = stored selftest_filter.json                match   
+m=2      q=4: largest sets found are MSRD with q-1 blocks (d = 4)           {"available":7,"checked":[{"MSRD":true,"N...   = stored q4_partials_checked.json            match   
+m=2      q=5: largest sets found are MSRD with q-1 blocks (d = 6)           {"available":9,"checked":[{"MSRD":true,"N...   = stored q5_partials_checked.json            match   
+m=2      q=7: largest sets found are MSRD with q-1 blocks (d = 10)          {"available":20,"checked":[{"MSRD":true,"...   = stored q7_partials_checked.json            match   
+m=2      q=8: largest sets found are MSRD with q-1 blocks (d = 12)          {"available":27,"checked":[{"MSRD":true,"...   = stored q8_partials_checked.json            match   
+m=2      q=9: largest sets found are MSRD with q-1 blocks (d = 14)                                                                                                      not run 
+m=2      Remark 6.19 family at q = 8                                                                                                                                    not run 
+m=2      enum32 (subspace level): ordered MSRD pairs (U_1,U_2), U_0 fixed   ["15552"]                                      ["15552"]; in stored log                     match   
+m=2      enum32: log                                                        9/9 lines (whole log)                          = stored enum32.log                          match   
+m=2      enum_k3 q=3: ordered completions (t=3 all B_1 / t=3 reps / t=4 ... ["972","2","0"]                                ["972","2","0"]; in stored log               match   
+m=2      check_T 32: Lemma T on the Thm 6.18 system, triangle by-product    9/9 lines (whole log)                          = stored check_T_32.log                      match   
+m=2      check_T lrs                                                        8/8 lines (whole log)                          = stored check_T_lrs.log                     match   
+m=2      m2_checks: reformulation, q=3 list (486), triangle by-product      14/14 lines (whole log)                        = stored m2_checks.log                       match   
+m=2      q=7 unreduced, program A: N                                                                                                                                    not run 
+m=2      q=7 unreduced, program A: maximal                                                                                                                              not run 
+m=2      q=7 unreduced, program A: hash_sum                                                                                                                             not run 
+m=2      q=7 unreduced, program A: hash_xor                                                                                                                             not run 
+m=2      q=7 unreduced, program A: maxhash_sum                                                                                                                          not run 
+m=2      q=7 unreduced, program A: maxhash_xor                                                                                                                          not run 
+m=2      q=7 unreduced, program A: total_nodes                                                                                                                          not run 
+m=2      q=7 unreduced, program A: comparison                                                                                                                           not run 
+m=2      q=8 unreduced, program A: N                                                                                                                                    not run 
+m=2      q=8 unreduced, program A: maximal                                                                                                                              not run 
+m=2      q=8 unreduced, program A: hash_sum                                                                                                                             not run 
+m=2      q=8 unreduced, program A: hash_xor                                                                                                                             not run 
+m=2      q=8 unreduced, program A: maxhash_sum                                                                                                                          not run 
+m=2      q=8 unreduced, program A: maxhash_xor                                                                                                                          not run 
+m=2      q=8 unreduced, program A: total_nodes                                                                                                                          not run 
+m=2      q=8 unreduced, program A: comparison                                                                                                                           not run 
+m=2      enum_k3 q=4, 5                                                                                                                                                 not run 
+thm A    s2_highk: (q,m,k) -> systems with q-1 full blocks + block of ra... [["2","2","3","2"],["3","2","3","6"],["2"...   [["2","2","3","2"],["3","2","3","6"],...;... match   
+thm A    s2_highk: log (9 short cells)                                      9/9 lines                                      = stored s2_highk.log, s2_highk_part2.log    match   
+thm A    dim3 V (k=3): normalised MSRD systems, 9 pairs (q,m)               ["2","6","0","0","0","0","0","0","0"]          ["2","6","0","0","0","0","0","0","0"]; in... match   
+thm A    dim3 V: log                                                        96/96 lines (whole log)                        = stored s2_k3.log                           match   
+thm A    c5_bruteforce rank2, q=2, m=3,4: rank-2 blocks giving MSRD         [["3","0"],["4","0"]]                          [["3","0"],["4","0"]]; in stored log         match   
+thm A    enum23: 8^6 normal forms, MSRD systems                             [["262144","0"]]                               [["262144","0"]]; in stored log              match   
+thm A    check_B: dimension step on random admissible pairs                 8/8 lines (whole log)                          = stored check_B.log                         match   
+thm A    ext33 3 3: completions of the LRS system                           1/1 lines                                      = stored ext33.log                           match   
+thm A    independent program thmA3e, cell (3,4,3): MSRD systems / verdict   [["0","NO SYSTEM"]]                            [["0","NO SYSTEM"]]; in stored log           match   
+thm A    independent program thmA3e, cell (3,4,3): log                      7/7 lines                                      = stored thmA3e_more.log                     match   
+thm A    independent program thmA3e, cell (5,3,3): MSRD systems / verdict   [["0","NO SYSTEM"]]                            [["0","NO SYSTEM"]]; in stored log           match   
+thm A    independent program thmA3e, cell (5,3,3): log                      7/7 lines                                      = stored thmA3e_more.log                     match   
+thm A    independent program thmA3e: (3,2) (4,2) (5,2) (2,3) (2,4) (2,5)... ["192","0","0","0","0","0","0","0"]            ["192","0","0","0","0","0","0","0"]          match   
+thm A    independent program thmA3 (3,2), unnormalised: unordered pairs ... ["7776"]                                       ["7776"]                                     match   
+thm A    independent program thmAq2, q=2: (m,k) = (2,2) (2,3) (3,2) | (3... ["SYSTEMS EXIST","SYSTEMS EXIST","SYSTEMS...   ["SYSTEMS EXIST","SYSTEMS EXIST","SYS...     match   
+thm A    s2_highk long cells (2,4,5) (2,5,4) (3,3,4)                                                                                                                    not run 
+thm A    independent program thmAq2, (m,k) = (6,3), (6,4), (6,5)                                                                                                        not run 
+points   c2_dim3_ext, three points: (q,m) -> normal forms (12 pairs)        [["2","3","2"],["4","3","6"],["2","5","12...   [["2","3","2"],["4","3","6"],["2","5"...;... match   
+points   c2_dim3_ext, three points: log                                     62/62 lines                                    = stored c2_triple.log                       match   
+points   c10: q=2, block {(x,x^2,x^4)}, m=3: 24 pairs, 8 triples; m=4: 1... 2/2 lines (whole log)                          = stored c10.log                             match   
+points   dim3 points: third-point sets, 8 pairs (q,m)                       ["{(): 3}","{((0, 0, 1),): 14}","{(): 30}...   in stored log                                match   
+points   dim3 points: log (summary lines)                                   74/74 lines                                    = stored s3_points.log                       match   
+points   triple_construct: (q,m,s) -> MSRD                                  [["2","3","1","True"],["2","5","1","True"...   [["2","3","1","True"],["2","5","1","T...;... match   
+points   triple_construct: log (14 of 16 systems)                           14/14 lines                                    = stored triple_construct.log                match   
+points   independent program thmD exh: systems with three points, 11 pairs  [["2","2","0"],["2","3","98"],["2","4","0...   [["2","2","0"],["2","3","98"],["2","4...     match   
+points   independent program thmD lrs: triply extended LRS, 10 pairs        [["2","3","MSRD"],["4","3","MSRD"],["8","...   [["2","3","MSRD"],["4","3","MSRD"],["...     match   
+points   c2_dim3_ext, three points, (2,7)                                                                                                                               not run 
+points   dim3 points (4,3)                                                                                                                                              not run 
+points   triple_construct: full log incl. (8,3), (4,5)                                                                                                                  not run 
+F_32     cex_f32: sum-rank weight distribution of the [(5,1,1,1,1),4,6] ... ["[(6, 29915), (7, 163370), (8, 586210), ...   ["[(6, 29915), (7, 163370), (8, 58621...     match   
+F_32     cex_f32: min distance | Singleton | MSRD                           [["6","6","True"]]                             [["6","6","True"]]                           match   
+F_32     cex_f32: M(n) > Q+1, kappa                                         [["35","33","4"]]                              [["35","33","4"]]                            match   
+F_32     c8 (C): hyperplane histogram of (5,1^4), k=4                       [["YES","w0:8680 w1:18910 w2:5270 w3:965"]]    [["YES","w0:8680 w1:18910 w2:5270 w3:...;... match   
+F_32     c8 (C): max hyperplane weight, 9 systems                           [["3","YES"],["3","YES"],["3","YES"],["3"...   [["3","YES"],["3","YES"],["3","YES"],...;... match   
+F_32     c8 (C): log                                                        27/27 lines (whole log)                        = stored c8.log                              match   
+F_32     s1_check: d for (5,1^4) k=4, (5,1^3) k=4, (5,1^5) k=5 (polynomi...                                                                                             not run 
+F_32     s1_check: log (weight distributions)                                                                                                                           not run 
+F_32     independent program thmE: G_k over F_32, k=2..5; weight distrib... ["6: 29915  7: 163370  8: 586210  9: 2690...   ["6: 29915  7: 163370  8: 586210  9: ...     match   
+F_32     independent program thmE: MSRD verdicts (F_32 k=2,3,4,5,4wd; F_... ["MSRD","MSRD","MSRD","MSRD","MSRD","NOT ...   ["MSRD","MSRD","MSRD","MSRD","MSRD","...     match   
+F_32     Computation (q = 2, m <= 11), c4_q2_moore m=3..11                  47/47 lines (whole log)                        = stored c4_rerun.log                        match   
+F_32     Computation (q = 2, m <= 11), moore_sets m=3..11                   34/34 lines (whole log)                        = stored moore_q2.log                        match   
+F_32     Computation (q = 2, m <= 11), ghost_q2 m=3..11 (also cells (2,6... 9/9 lines (whole log)                          = stored ghost_q2.log                        match   
+F_32     c3 (Python): hyperplane histogram of (5,1^4), k=4                                                                                                              not run 
+F_32     c3 (Python): log                                                                                                                                               not run 
+F_32     f128_k5: (7,1,1,1), K=5 over F_128                                                                                                                             not run 
+dim 2    s4_orbits: classes = Burnside formula, 13 pairs                    [["2","2","1","1","1"],["2","3","1","1","...   [["2","2","1","1","1"],["2","3","1","...;... match   
+dim 2    s4_orbits: log (13 of 14 pairs)                                    13/13 lines                                    = stored s4_orbits.log                       match   
+dim 2    lrs_dual: duals of LRS codes have constant s, 8 pairs              18/18 lines (whole log)                        = stored lrs_dual.log                        match   
+dim 2    c9_checks [2]: classes by orbit enumeration = Burnside formula ... [["1","1"],["2","2"],["3","3"],["2","2"],...   [["1","1"],["2","2"],["3","3"],["2","...;... match   
+dim 2    c9_checks [1],[2]: log                                             18/18 lines                                    = stored c9.log                              match   
+dim 2    independent program thmF: orbits = formula, 14 pairs               [["1","1","MATCH"],["2","2","MATCH"],["1"...   [["1","1","MATCH"],["2","2","MATCH"],...     match   
+dim 2    s4_orbits: full log incl. (4,4)                                                                                                                                not run 
+dim 2    c9_checks: full log (Burnside = orbit enumeration, [2])                                                                                                        not run 
+dim 3 a  table of profiles in dim 3, c2_dim3_ext: (q,m) -> LRS / other, ... [["2","2","1","0"],["3","2","1","2"],["4"...   [["2","2","1","0"],["3","2","1","2"],...;... match   
+dim 3 a  table of profiles in dim 3, c2_dim3_ext: log                       98/98 lines                                    = stored c2_small.log, c2_more.log, c2_mo... match   
+dim 3 a  table of profiles in dim 3, classify31 (lemma-free): LRS, TM-on... [["2","2","1","0","0","0"],["3","2","1","...   in stored log                                match   
+dim 3 a  table of profiles in dim 3, classify31: log                        28/28 lines (whole log)                        = stored classify31.log                      match   
+dim 3 a  m = 2 cells, c7_m2_criterion: normal forms for q=3,4,5,7,8         [["3","1"],["1","1"],["1","1"],["1","1"],...   [["3","1"],["1","1"],["1","1"],["1","...;... match   
+dim 3 a  c5_bruteforce pts q=3: systems with 2 / 3 points                   [["2","1944"],["3","0"]]                       [["2","1944"],["3","0"]]; in stored log      match   
+dim 3 a  table of profiles in dim 3, cell (3,4) with the lemma-free code                                                                                                not run 
+dim 3 a  table of profiles in dim 3, c2_dim3_ext: long cells (16,2) (17,...                                                                                             not run 
+dim 3 a  c2_validate_all (summary lines)                                                                                                                                not run 
+dim 3 a  c5_bruteforce pts q=4                                                                                                                                          not run 
+dim 3 b  rank-2 blocks in dim 3, c6_pure_dim3 q=4: systems; concurrent+e... [["7",""],["","5"],["","2"]]                   [["7",""],["","5"],["","2"]]; in stored log  match   
+dim 3 b  rank-2 blocks in dim 3, c6_pure_dim3 q=4: log                      10/10 lines (whole log)                        = stored c6_q4.log                           match   
+dim 3 b  rank-2 blocks in dim 3, pure_dim3 q=3 (972 compatible sublines)    6/6 lines                                      = stored pure_dim3.log                       match   
+dim 3 b  rank-2 blocks in dim 3, pure_dim3 q=4: compatible / triples / p...                                                                                             not run 
+dim 3 b  rank-2 blocks in dim 3, c6_pure_dim3 q=5: systems; all concurre...                                                                                             not run 
+dim 4    q rank-2 blocks in dim 4, c1_fullq_dim4 q=4: candidates / MSRD ... [["25","0"]]                                   [["25","0"]]; in stored log                  match   
+dim 4    q rank-2 blocks in dim 4, full4_q4 (other route): four-block sy... ["0","0"]                                      ["0","0"]; in stored log                     match   
+dim 4    q rank-2 blocks in dim 4, full4_q4: log                            3/3 lines (whole log)                          = stored full4_q4.log                        match   
+dim 4    q rank-2 blocks in dim 4, c1b_fullq_dim4 q=5: candidates / MSRD... [["1216","0"]]                                 [["1216","0"]]; in stored log                match   
+dim 4    q rank-2 blocks in dim 4, c1b q=5 'three' (sanity: 7 three-bloc... 3/3 lines (whole log)                          = stored c1b_q5_three.log                    match   
+dim 4    q rank-2 blocks in dim 4, full4_control (positive control of th...                                                                                             not run 
+further  quad4 (q,m)=(3,4): candidates, solutions, joined, consistent, k=4  [["160","2","0","0","0"]]                      [["160","2","0","0","0"]]; in stored log     match   
+further  quad4 (q,m)=(4,4): candidates, solutions, joined, consistent, k=4  [["1360","4","0","0","0"]]                     [["1360","4","0","0","0"]]; in stored log    match   
+further  quad4 (q,m)=(3,5): candidates, solutions, joined, consistent, k=4  [["17424","4","0","0","0"]]                    [["17424","4","0","0","0"]]; in stored log   match   
+further  quad4 (q,m)=(4,5): candidates, solutions, joined, consistent, k=4  [["196416","24","48","0","0"]]                 [["196416","24","48","0","0"]]; in stored... match   
+further  quad4 (q,m)=(5,5): candidates, solutions, joined, consistent, k=4  [["1012176","28","32","0","0"]]                [["1012176","28","32","0","0"]]; in store... match   
+further  quad4 (q,m)=(7,5): candidates, solutions, joined, consistent, k=4  [["10083600","52","96","0","0"]]               [["10083600","52","96","0","0"]]; in stor... match   
+further  quad4 (q,m)=(3,7): candidates, solutions, joined, consistent, k=4  [["983700","6","0","0","0"]]                   [["983700","6","0","0","0"]]; in stored log  match   
+further  quad4 (q,m)=(3,8): candidates, solutions, joined, consistent, k=4  [["472320","4","0","0","0"]]                   [["472320","4","0","0","0"]]; in stored log  match   
+further  quad4 (q,m)=(3,9): candidates, solutions, joined, consistent, k=4  [["8856900","6","0","0","0"]]                  [["8856900","6","0","0","0"]]; in stored log match   
+further  quad4 (q,m)=(3,10): candidates, solutions, joined, consistent, k=4 [["4251456","4","0","0","0"]]                  [["4251456","4","0","0","0"]]; in stored log match   
+further  quad4 (q,m)=(8,5): candidates, solutions, joined, consistent, k=4                                                                                              not run 
+further  quad4 (q,m)=(9,5): candidates, solutions, joined, consistent, k=4                                                                                              not run 
+further  quad4 (q,m)=(4,7): candidates, solutions, joined, consistent, k=4                                                                                              not run 
+further  quad4 (q,m)=(5,7): candidates, solutions, joined, consistent, k=4                                                                                              not run 
+further  quad4 (q,m)=(11,5): candidates, solutions, joined, consistent, k=4                                                                                             not run 
+further  quad4 (q,m)=(4,9): candidates, solutions, joined, consistent, k=4                                                                                              not run 
+further  quad4 (q,m)=(3,11): candidates, solutions, joined, consistent, k=4                                                                                             not run 
+further  quad4 (q,m)=(4,10): candidates, solutions, joined, consistent, k=4                                                                                             not run 
+further  quad4 (q,m)=(13,5): candidates, solutions, joined, consistent, k=4                                                                                             not run 
+further  bf mode 3 (independent pair list), (3,5)                           [["17424","4"]]                                [["17424","4"]]; in stored log               match   
+further  bf mode 3 (independent pair list), (4,5)                                                                                                                       not run 
+further  bf mode 4, (3,5): normal forms / solutions                                                                                                                     not run 
+further  bf mode 4, (3,5): log                                                                                                                                          not run 
+further  bf mode 3, (3,7)                                                                                                                                               not run 
+further  bf mode 3, (5,5)                                                                                                                                               not run 
+lemma    gfcheck (Lemma L): (2,3) (3,3) (2,4)                               12/12 lines                                    = stored gfcheck.log                         match   
+lemma    gfcheck (Lemma L): (4,3)                                                                                                                                       not run 
+lemma    gfcheck (Lemma L): (2,5)                                           4/4 lines (whole log)                          = stored gfcheck_2_1_5.log                   match   
+F_32     validate.c on the F_32 system: weight distribution                 ["6: 29915 7: 163370 8: 586210 9: 269080"]     ["6: 29915 7: 163370 8: 586210 9: 269...;... match   
+F_32     gen_sys: system file of the F_32 code identical to the stored one  15/15 lines (whole log)                        = stored sys_f32_k4.txt                      match   
+further  bfq2 m=3                                                           4/4 lines (whole log)                          = stored bfq2_m3.log                         match   
+further  bfq2 m=4                                                           4/4 lines (whole log)                          = stored bfq2_m4.log                         match   
+suppl.   thmA_k3 (3,4,3): scattered with zero x-coefficient / after prun... [["70560","128640","0"]]                       [["70560","128640","0"]]; in stored log      match   
+suppl.   thmA_k3 (3,4,3): log                                               9/9 lines (whole log)                          = stored thmA_k3_q3_m4.log                   match   
+suppl.   thmA_k3 (2,6,3): scattered with zero x-coefficient / after prun... [["126","124","0"]]                            [["126","124","0"]]; in stored log           match   
+suppl.   thmA_k3 (2,6,3): log                                               9/9 lines (whole log)                          = stored thmA_k3_q2_m6.log                   match   
+suppl.   thmA_k3 small cells and controls: (q,m) -> MSRD systems            [["2","2","96"],["3","2","15552"],["2","3...   [["2","2","96"],["3","2","15552"],["2...;... match   
+suppl.   thmA_k3 small cells and controls: log                              60/60 lines (whole log)                        = stored thmA_k3_small.log                   match   
+suppl.   a1_cor610: hyperplane histogram and codeword weight distributio... [["[(0, 8680), (1, 18910), (2, 5270), (3,...   [["[(0, 8680), (1, 18910), (2, 5270),...;... match   
+suppl.   a1_cor610: profile, k -> M(n), bound of Cor. 6.10 of the source... [["5, 1, 1, 1","4","34","35","not attaine...   [["5, 1, 1, 1","4","34","35","not att...;... match   
+suppl.   a1_cor610: log                                                     9/9 lines (whole log)                          = stored a1_cor610.log                       match   
+suppl.   a1_cor610 full: G_5 with 5 points: max weight, d, Singleton bou... [["4","6","6","True"]]                         [["4","6","6","True"]]; in stored log        match   
+suppl.   a1_cor610 full: log (the stored log predates the last line of t... 10/10 lines                                    = stored a1_cor610_full.log, a1_cor610.log   match   
+suppl.   a2_reduction: cases / mismatches                                   [["38508","0"]]                                [["38508","0"]]; in stored log               match   
+suppl.   a2_reduction: log                                                  9/9 lines (whole log)                          = stored a2_reduction.log                    match   
+suppl.   a2_sanity_f9: no point can be added to the three-block system o... 2/2 lines (whole log)                          = stored a2_sanity_f9.log                    match   
+suppl.   g2_g3_f4: profiles of MSRD systems of dimension 3 over F_4 with... [["2, 1","16"],["2, 1, 1","48"],["2, 2","...   [["2, 1","16"],["2, 1, 1","48"],["2, ...;... match   
+suppl.   g2_g3_f4: log                                                      15/15 lines (whole log)                        = stored g2_g3_f4.log                        match   
+suppl.   g5_formulas: change of basis and block scalars in the normal form  3/3 lines (whole log)                          = stored g5_formulas.log                     match   
+suppl.   lrs_dual TEST 3: s -> pairs tested / LRS presentations, (3,3) a... [["[1, 1]","676","52"],["[1, 2]","676","0...   [["[1, 1]","676","52"],["[1, 2]","676...;... match   
+suppl.   lrs_dual: log (TESTS 1, 2 at six pairs (q,m); TEST 3)              36/36 lines (whole log)                        = stored lrs_dual.log                        match   
+suppl.   lrs_s_classes (3,5), k=2..5: presentations w.r.t. q^4, q^2, q^3    ["242","0","0","242","0","0","242","0","0...   ["242","0","0","242","0","0","242","0...;... match   
+suppl.   lrs_s_classes: log                                                 12/12 lines (whole log)                        = stored lrs_s_classes.log                   match   
+suppl.   twisted: non-zero twists tested / MSRD, 12 (field, k, generator... [["26","0"],["26","0"],["26","0"],["26","...   [["26","0"],["26","0"],["26","0"],["2...;... match   
+suppl.   twisted: log                                                       19/19 lines (whole log)                        = stored twisted.log                         match   
+suppl.   u1_w: q=3,4,5: delta tested / scattered / norm class for some p... [["40","40","0"],["170","170","0"],["6","...   [["40","40","0"],["170","170","0"],["...;... match   
+suppl.   u1_w: log                                                          6/6 lines (whole log)                          = stored u1_w.log                            match   
+suppl.   lprime_count34: (q,m) -> scattered with zero x-coefficient / mo... [["3","3","390","52"],["4","3","2772","12...   [["3","3","390","52"],["4","3","2772"...;... match   
+suppl.   lprime_count34: log                                                4/4 lines (whole log)                          = stored lprime_count34.log                  match   
+suppl.   lprime full: (q,m) -> tuples satisfying the hypothesis / not of... [["2","2","12","0","OK"],["2","3","112","...   [["2","2","12","0","OK"],["2","3","11...;... match   
+suppl.   lprime full: log                                                   6/6 lines (whole log)                          = stored lprime_full.log                     match   
+suppl.   lprime reduced, 9 pairs (q,m): tuples not of the claimed form      [["0","OK"],["0","OK"],["0","OK"],["0","O...   [["0","OK"],["0","OK"],["0","OK"],["0...;... match   
+suppl.   lprime reduced: log (the stored run stops with an error at the ... 9/9 lines                                      = stored lprime_reduced.log                  match   
+suppl.   a5_f1_search: (q,m), s -> (generator, points) tried / LRS prese... [["3","3","(1, 1)","676","52"],["3","3","...   [["3","3","(1, 1)","676","52"],["3","...;... match   
+suppl.   a5_f1_search: log                                                  11/11 lines (whole log)                        = stored a5_f1_search.log                    match   
+suppl.   a5_dual: TESTS A, B (dual = LRS code); TEST C (one representati... 28/28 lines (whole log)                        = stored a5_dual.log                         match   
+suppl.   a3_f4_dim3: profiles of MSRD systems of dimension 3 over F_4 wi... [["2, 1","30240"],["2, 1, 1","272160"],["...   [["2, 1","30240"],["2, 1, 1","272160"...;... match   
+suppl.   a3_f4_dim3: log                                                    9/9 lines (whole log)                          = stored a3_f4_dim3.log                      match   
+suppl.   a4_ghost: q = 2, definition = kernel criterion, 10 cells (m,k)     16/16 lines (whole log)                        = stored a4_ghost.log                        match   
+suppl.   a2_params: mismatches of the two wordings of clause (a) (a1_ame... [["a1_amend","1660"],["a1_fixed","0"]]         [["a1_amend","1660"],["a1_fixed","0"]]; i... match   
+suppl.   a2_params: log (97850 cases)                                       23/23 lines (whole log)                        = stored a2_params.log                       match   
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+rows: 279   match: 216   MISMATCH: 0   MISSING: 0   not run (long runs, not part of make quick): 63

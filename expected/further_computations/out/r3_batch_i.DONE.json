@@ -1,0 +1,10 @@
+{
+ "id": "r3_batch_i",
+ "exit_code": 0,
+ "wall_s": 980.7,
+ "oom_kills": 0,
+ "memory_peak_gb": 0.01,
+ "command": "./run_batch_i.sh",
+ "ended_utc": "2026-11-28T02:53:58Z",
+ "cause": null
+}

@@ -1,0 +1,10 @@
+q=4: points/lines 273, Baer sublines 18564 (expected 18564)  time 21s
+sublines compatible with B_1: 9216
+   orbit of B_2 candidates: size 9216
+orbit representatives for B_2: 1  time 21s
+   B_2 rep done: systems so far 7 time 21s
+RESULT q=4: MSRD systems {B_1, B_2 rep, ...} with q-1 Baer sublines: 7
+   class (lines, #addable points, extendable by two points): ('concurrent', 2, 'ext2')  count 5
+   class (lines, #addable points, extendable by two points): ('non-concurrent', 0, 'no-ext2')  count 2
+   example ('non-concurrent', 0, 'no-ext2') : [[(0, 1, 0), (1, 0, 0), (1, 1, 0), (1, 10, 0), (1, 11, 0)], [(0, 0, 1), (1, 12, 1), (1, 12, 2), (1, 12, 5), (1, 12, 6)], [(1, 2, 14), (1, 4, 15), (1, 6, 7), (1, 8, 13), (1, 15, 8)]]
+     validated from the definition: True

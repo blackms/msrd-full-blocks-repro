@@ -1,0 +1,14 @@
+q = 5 Baer sublines: 130
+sublines disjoint from S_1: 30  orbit reps for S_3: 2
+matrices: 358825 time 13s
+ S3 rep: matrices surviving S_2-free conditions: 4855 time 13s
+   S2 done: candidates (S_j, M_j): 157  solutions so far: 0 time 13s
+   S2 done: candidates (S_j, M_j): 157  solutions so far: 0 time 13s
+ S3 rep: matrices surviving S_2-free conditions: 9865 time 14s
+   S2 done: candidates (S_j, M_j): 196  solutions so far: 0 time 14s
+   S2 done: candidates (S_j, M_j): 196  solutions so far: 0 time 14s
+   S2 done: candidates (S_j, M_j): 157  solutions so far: 0 time 14s
+   S2 done: candidates (S_j, M_j): 196  solutions so far: 0 time 14s
+   S2 done: candidates (S_j, M_j): 157  solutions so far: 0 time 14s
+RESULT q=5: single-block candidates in total 1216; MSRD systems with q blocks (definition): 0
+exit 0

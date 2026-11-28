@@ -1,0 +1,60 @@
+== args: 2 2 0
+field F_2^2: x^2 = -(1,1) [low coefficients c_0..c_{m-1}]
+(q,m,k) = (2,2,3), Q = 4, classes of F^*/F_q^* = 3, normalisation = 0
+candidates with zero x-coefficient: 3; scattered (set S): 3
+scattered q-polynomials in all (set S~ = S + F x): 12
+first-block polynomials f_1 examined: 12
+pairs (f_1,g_1) with all F_q-combinations scattered: 96
+candidate systems after the value-set conditions on f, g: 96
+candidates passing the pruning on all F_q-directions (given the complete test): 96
+MSRD systems (complete test on all hyperplanes): 96
+== args: 3 2 0
+field F_3^2: x^2 = -(2,1) [low coefficients c_0..c_{m-1}]
+(q,m,k) = (3,2,3), Q = 9, classes of F^*/F_q^* = 4, normalisation = 0
+candidates with zero x-coefficient: 8; scattered (set S): 8
+scattered q-polynomials in all (set S~ = S + F x): 72
+first-block polynomials f_1 examined: 72
+pairs (f_1,g_1) with all F_q-combinations scattered: 3888
+candidate systems after the value-set conditions on f, g: 62208
+candidates passing the pruning on all F_q-directions (given the complete test): 31104
+MSRD systems (complete test on all hyperplanes): 15552
+== args: 2 3 1
+field F_2^3: x^3 = -(1,1,0) [low coefficients c_0..c_{m-1}]
+(q,m,k) = (2,3,3), Q = 8, classes of F^*/F_q^* = 7, normalisation = 1
+candidates with zero x-coefficient: 63; scattered (set S): 14
+scattered q-polynomials in all (set S~ = S + F x): 112
+first-block polynomials f_1 examined: 2
+pairs (f_1,g_1) with all F_q-combinations scattered: 12
+candidate systems after the value-set conditions on f, g: 12
+candidates passing the pruning on all F_q-directions (given the complete test): 12
+MSRD systems (complete test on all hyperplanes): 0
+== args: 3 3 1
+field F_3^3: x^3 = -(1,2,0) [low coefficients c_0..c_{m-1}]
+(q,m,k) = (3,3,3), Q = 27, classes of F^*/F_q^* = 13, normalisation = 1
+candidates with zero x-coefficient: 728; scattered (set S): 390
+scattered q-polynomials in all (set S~ = S + F x): 10530
+first-block polynomials f_1 examined: 15
+pairs (f_1,g_1) with all F_q-combinations scattered: 1608
+candidate systems after the value-set conditions on f, g: 32448
+candidates passing the pruning on all F_q-directions (given the complete test): 3744
+MSRD systems (complete test on all hyperplanes): 0
+== args: 2 4 1
+field F_2^4: x^4 = -(1,1,0,0) [low coefficients c_0..c_{m-1}]
+(q,m,k) = (2,4,3), Q = 16, classes of F^*/F_q^* = 15, normalisation = 1
+candidates with zero x-coefficient: 4095; scattered (set S): 30
+scattered q-polynomials in all (set S~ = S + F x): 480
+first-block polynomials f_1 examined: 2
+pairs (f_1,g_1) with all F_q-combinations scattered: 28
+candidate systems after the value-set conditions on f, g: 28
+candidates passing the pruning on all F_q-directions (given the complete test): 28
+MSRD systems (complete test on all hyperplanes): 0
+== args: 2 5 1
+field F_2^5: x^5 = -(1,0,1,0,0) [low coefficients c_0..c_{m-1}]
+(q,m,k) = (2,5,3), Q = 32, classes of F^*/F_q^* = 31, normalisation = 1
+candidates with zero x-coefficient: 1048575; scattered (set S): 124
+scattered q-polynomials in all (set S~ = S + F x): 3968
+first-block polynomials f_1 examined: 4
+pairs (f_1,g_1) with all F_q-combinations scattered: 120
+candidate systems after the value-set conditions on f, g: 120
+candidates passing the pruning on all F_q-directions (given the complete test): 120
+MSRD systems (complete test on all hyperplanes): 0

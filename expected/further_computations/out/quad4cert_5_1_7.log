@@ -1,0 +1,93 @@
+# field F_78125 = F_5[w]/(w^7 = 2*w^0 + 1*w^1), q = 5, m = 7, elements printed as logs of w (Z = zero)
+SOL s1=1 t1=2 s2=1 t2=2 nu=1 logb=6 normclass_b=2
+SOL s1=1 t1=2 s2=1 t2=2 nu=3 logb=18 normclass_b=2
+SOL s1=1 t1=4 s2=1 t2=4 nu=2 logb=19843 normclass_b=3
+SOL s1=1 t1=4 s2=1 t2=4 nu=2 logb=58905 normclass_b=1
+SOL s1=1 t1=6 s2=1 t2=6 nu=1 logb=62499 normclass_b=3
+SOL s1=1 t1=6 s2=1 t2=6 nu=2 logb=46874 normclass_b=2
+SOL s1=1 t1=6 s2=1 t2=6 nu=3 logb=31249 normclass_b=1
+SOL s1=2 t1=1 s2=2 t2=1 nu=2 logb=13021 normclass_b=1
+SOL s1=2 t1=1 s2=2 t2=1 nu=2 logb=52083 normclass_b=3
+SOL s1=2 t1=4 s2=2 t2=4 nu=1 logb=26 normclass_b=2
+SOL s1=2 t1=4 s2=2 t2=4 nu=3 logb=78 normclass_b=2
+SOL s1=2 t1=5 s2=2 t2=5 nu=1 logb=74999 normclass_b=3
+SOL s1=2 t1=5 s2=2 t2=5 nu=2 logb=71874 normclass_b=2
+SOL s1=2 t1=5 s2=2 t2=5 nu=3 logb=68749 normclass_b=1
+SOL s1=3 t1=4 s2=3 t2=4 nu=1 logb=77499 normclass_b=3
+SOL s1=3 t1=4 s2=3 t2=4 nu=2 logb=76874 normclass_b=2
+SOL s1=3 t1=4 s2=3 t2=4 nu=3 logb=76249 normclass_b=1
+SOL s1=3 t1=5 s2=3 t2=5 nu=2 logb=12021 normclass_b=1
+SOL s1=3 t1=5 s2=3 t2=5 nu=2 logb=51083 normclass_b=3
+SOL s1=3 t1=6 s2=3 t2=6 nu=1 logb=126 normclass_b=2
+SOL s1=3 t1=6 s2=3 t2=6 nu=3 logb=378 normclass_b=2
+SOL s1=4 t1=1 s2=4 t2=1 nu=1 logb=626 normclass_b=2
+SOL s1=4 t1=1 s2=4 t2=1 nu=3 logb=1878 normclass_b=2
+SOL s1=4 t1=2 s2=4 t2=2 nu=2 logb=27043 normclass_b=3
+SOL s1=4 t1=2 s2=4 t2=2 nu=2 logb=66105 normclass_b=1
+SOL s1=4 t1=3 s2=4 t2=3 nu=1 logb=77999 normclass_b=3
+SOL s1=4 t1=3 s2=4 t2=3 nu=2 logb=77874 normclass_b=2
+SOL s1=4 t1=3 s2=4 t2=3 nu=3 logb=77749 normclass_b=1
+SOL s1=5 t1=2 s2=5 t2=2 nu=1 logb=78099 normclass_b=3
+SOL s1=5 t1=2 s2=5 t2=2 nu=2 logb=78074 normclass_b=2
+SOL s1=5 t1=2 s2=5 t2=2 nu=3 logb=78049 normclass_b=1
+SOL s1=5 t1=3 s2=5 t2=3 nu=1 logb=3126 normclass_b=2
+SOL s1=5 t1=3 s2=5 t2=3 nu=3 logb=9378 normclass_b=2
+SOL s1=5 t1=6 s2=5 t2=6 nu=2 logb=26043 normclass_b=3
+SOL s1=5 t1=6 s2=5 t2=6 nu=2 logb=65105 normclass_b=1
+SOL s1=6 t1=1 s2=6 t2=1 nu=1 logb=78119 normclass_b=3
+SOL s1=6 t1=1 s2=6 t2=1 nu=2 logb=78114 normclass_b=2
+SOL s1=6 t1=1 s2=6 t2=1 nu=3 logb=78109 normclass_b=1
+SOL s1=6 t1=3 s2=6 t2=3 nu=2 logb=19221 normclass_b=1
+SOL s1=6 t1=3 s2=6 t2=3 nu=2 logb=58283 normclass_b=3
+SOL s1=6 t1=5 s2=6 t2=5 nu=1 logb=15626 normclass_b=2
+SOL s1=6 t1=5 s2=6 t2=5 nu=3 logb=46878 normclass_b=2
+# step 1: dimension-3 pairs: candidates 158201100, solutions 42
+CERT st=(2,6) st'=(2,6) a=6 b=62499 zero=78124 lambda=(27913,47424,0)
+CERT st=(2,6) st'=(2,6) a=18 b=31249 zero=78124 lambda=(57284,31581,0)
+CERT st=(4,6) st'=(4,6) a=19843 b=46874 zero=78124 lambda=(47692,75525,0)
+CERT st=(4,6) st'=(4,6) a=58905 b=46874 zero=78124 lambda=(44554,56665,0)
+CERT st=(6,2) st'=(6,2) a=62499 b=6 zero=78124 lambda=(47424,27913,0)
+CERT st=(6,2) st'=(6,2) a=31249 b=18 zero=78124 lambda=(31581,57284,0)
+CERT st=(6,4) st'=(6,4) a=46874 b=19843 zero=78124 lambda=(75525,47692,0)
+CERT st=(6,4) st'=(6,4) a=46874 b=58905 zero=78124 lambda=(56665,44554,0)
+CERT st=(1,5) st'=(1,5) a=13021 b=71874 zero=78124 lambda=(59325,44548,0)
+CERT st=(1,5) st'=(1,5) a=52083 b=71874 zero=78124 lambda=(11844,59901,0)
+CERT st=(4,5) st'=(4,5) a=26 b=74999 zero=78124 lambda=(60520,67347,0)
+CERT st=(4,5) st'=(4,5) a=78 b=68749 zero=78124 lambda=(14222,30259,0)
+CERT st=(5,1) st'=(5,1) a=71874 b=13021 zero=78124 lambda=(44548,59325,0)
+CERT st=(5,1) st'=(5,1) a=71874 b=52083 zero=78124 lambda=(59901,11844,0)
+CERT st=(5,4) st'=(5,4) a=74999 b=26 zero=78124 lambda=(67347,60520,0)
+CERT st=(5,4) st'=(5,4) a=68749 b=78 zero=78124 lambda=(30259,14222,0)
+CERT st=(4,5) st'=(4,5) a=76874 b=12021 zero=78124 lambda=(14222,30259,0)
+CERT st=(4,5) st'=(4,5) a=76874 b=51083 zero=78124 lambda=(60520,67347,0)
+CERT st=(4,6) st'=(4,6) a=77499 b=126 zero=78124 lambda=(47692,75525,0)
+CERT st=(4,6) st'=(4,6) a=76249 b=378 zero=78124 lambda=(44554,56665,0)
+CERT st=(5,4) st'=(5,4) a=12021 b=76874 zero=78124 lambda=(30259,14222,0)
+CERT st=(5,4) st'=(5,4) a=51083 b=76874 zero=78124 lambda=(67347,60520,0)
+CERT st=(6,4) st'=(6,4) a=126 b=77499 zero=78124 lambda=(75525,47692,0)
+CERT st=(6,4) st'=(6,4) a=378 b=76249 zero=78124 lambda=(56665,44554,0)
+CERT st=(1,3) st'=(1,3) a=626 b=77999 zero=78124 lambda=(1029,14464,0)
+CERT st=(1,3) st'=(1,3) a=1878 b=77749 zero=78124 lambda=(51525,19102,0)
+CERT st=(2,3) st'=(2,3) a=27043 b=77874 zero=78124 lambda=(13123,74876,0)
+CERT st=(2,3) st'=(2,3) a=66105 b=77874 zero=78124 lambda=(29519,55678,0)
+CERT st=(3,1) st'=(3,1) a=77999 b=626 zero=78124 lambda=(14464,1029,0)
+CERT st=(3,1) st'=(3,1) a=77749 b=1878 zero=78124 lambda=(19102,51525,0)
+CERT st=(3,2) st'=(3,2) a=77874 b=27043 zero=78124 lambda=(74876,13123,0)
+CERT st=(3,2) st'=(3,2) a=77874 b=66105 zero=78124 lambda=(55678,29519,0)
+CERT st=(2,3) st'=(2,3) a=78099 b=3126 zero=78124 lambda=(13123,74876,0)
+CERT st=(2,3) st'=(2,3) a=78049 b=9378 zero=78124 lambda=(29519,55678,0)
+CERT st=(2,6) st'=(2,6) a=78074 b=26043 zero=78124 lambda=(27913,47424,0)
+CERT st=(2,6) st'=(2,6) a=78074 b=65105 zero=78124 lambda=(57284,31581,0)
+CERT st=(3,2) st'=(3,2) a=3126 b=78099 zero=78124 lambda=(74876,13123,0)
+CERT st=(3,2) st'=(3,2) a=9378 b=78049 zero=78124 lambda=(55678,29519,0)
+CERT st=(6,2) st'=(6,2) a=26043 b=78074 zero=78124 lambda=(47424,27913,0)
+CERT st=(6,2) st'=(6,2) a=65105 b=78074 zero=78124 lambda=(31581,57284,0)
+CERT st=(1,3) st'=(1,3) a=78114 b=19221 zero=78124 lambda=(51525,19102,0)
+CERT st=(1,3) st'=(1,3) a=78114 b=58283 zero=78124 lambda=(1029,14464,0)
+CERT st=(1,5) st'=(1,5) a=78119 b=15626 zero=78124 lambda=(11844,59901,0)
+CERT st=(1,5) st'=(1,5) a=78109 b=46878 zero=78124 lambda=(59325,44548,0)
+CERT st=(3,1) st'=(3,1) a=19221 b=78114 zero=78124 lambda=(19102,51525,0)
+CERT st=(3,1) st'=(3,1) a=58283 b=78114 zero=78124 lambda=(14464,1029,0)
+CERT st=(5,1) st'=(5,1) a=15626 b=78119 zero=78124 lambda=(59901,11844,0)
+CERT st=(5,1) st'=(5,1) a=46878 b=78109 zero=78124 lambda=(44548,59325,0)
+# step 2: joined candidates 48, pairwise-consistent 0; step 3: two-block systems in dimension 4: 0

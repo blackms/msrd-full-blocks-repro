@@ -1,0 +1,4 @@
+# field F_243 = F_3[w]/(w^5 = 2*w^0 + 1*w^1), q = 3, m = 5, elements printed as logs of w (Z = zero)
+# bf mode 4: a3 = w^nu fixed, a1,a2 over F^*, definition-level weights, supports {1,2,4},{1,3,4},{2,3,4},{1,2,3},{1,2,3,4}, then the rest
+# candidates passing the three projections: 0
+# candidates 8433216, solutions 0

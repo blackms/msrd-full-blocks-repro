@@ -1,0 +1,2 @@
+q=2 m=3: admissible points 24, pairs (profile (m,1,1)) 24, triples (profile (m,1,1,1)) 8; example validated from the definition: True
+q=2 m=4: admissible points 2, pairs (profile (m,1,1)) 1, triples (profile (m,1,1,1)) 0; example validated from the definition: None

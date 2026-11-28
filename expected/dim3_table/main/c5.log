@@ -1,0 +1,8 @@
+q=3: lines 91, Baer sublines 2730 (expected 2730), time 0s
+sublines compatible with the points: 1296 time 1s
+RESULT pts q=3 npts=2: number of MSRD systems {q-1 Baer sublines} + e_1..e_2 (definition): 1944   time 1s
+q=3: lines 91, Baer sublines 2730 (expected 2730), time 1s
+sublines compatible with the points: 320 time 2s
+RESULT pts q=3 npts=3: number of MSRD systems {q-1 Baer sublines} + e_1..e_3 (definition): 0   time 2s
+RESULT rank2 q=2 m=3: rank-2 blocks E with ({(x,x^2,x^4)}, E) MSRD in dimension 3: 0 (each E counted 3 times as ordered pair base)  time 0s
+RESULT rank2 q=2 m=4: rank-2 blocks E with ({(x,x^2,x^4)}, E) MSRD in dimension 3: 0 (each E counted 3 times as ordered pair base)  time 1s

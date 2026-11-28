@@ -1,0 +1,10 @@
+{
+ "id": "job_q5",
+ "exit_code": 0,
+ "wall_s": 91.5,
+ "oom_kills": 0,
+ "memory_peak_gb": 0.08,
+ "command": "sh code/run_q5.sh",
+ "ended_utc": "2026-11-27T22:29:50Z",
+ "cause": null
+}

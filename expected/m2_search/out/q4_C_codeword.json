@@ -1,0 +1,29 @@
+{
+ "q": 4,
+ "sublines_tested_per_node": 18564,
+ "codewords_per_test": 4095,
+ "codeword_valid_B2": 9216,
+ "expected_q^5(q-1)^2": 9216,
+ "H_orbits_on_valid_B2": 1,
+ "orbits": [
+  {
+   "rep_codes": [
+    1,
+    289,
+    290,
+    296,
+    299
+   ],
+   "orbit_size": 9216,
+   "c": {
+    "2": 1,
+    "3": 7
+   },
+   "maximal": {
+    "3": 7
+   }
+  }
+ ],
+ "block_extension_tests": 167076,
+ "wall_s": 2.3
+}

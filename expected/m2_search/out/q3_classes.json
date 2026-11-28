@@ -1,0 +1,106 @@
+{
+ "q": 3,
+ "solutions_through_B1": 486,
+ "sublines": 2730,
+ "checker_passed": 486,
+ "weight_distributions": [
+  "{\"0\": 1, \"4\": 408, \"5\": 96, \"6\": 224}"
+ ],
+ "total_solutions": 442260,
+ "expected_total": 442260,
+ "paper_example_orbit_by_a": {
+  "4": 0,
+  "5": 0,
+  "7": 0,
+  "8": 0
+ },
+ "PGL_order": 42456960,
+ "PGammaL_order": 84913920,
+ "num_PGL_classes": 1,
+ "num_PGammaL_classes": 1,
+ "PGammaL_classes": [
+  {
+   "pgl_orbits": [
+    0
+   ],
+   "size": 442260,
+   "stabiliser_in_PGammaL": 192
+  }
+ ],
+ "PGL_orbits": [
+  {
+   "pgl_orbit": 0,
+   "size": 442260,
+   "stabiliser_in_PGL": 96,
+   "pgl_order_divisible": true,
+   "lines_concurrent": false,
+   "characters": {
+    "0": 28,
+    "1": 12,
+    "2": 48,
+    "4": 3
+   },
+   "tangents_through_each_point": [
+    1
+   ],
+   "rep_point_codes": [
+    [
+     9,
+     81,
+     90,
+     99
+    ],
+    [
+     127,
+     128,
+     129,
+     132
+    ],
+    [
+     157,
+     158,
+     160,
+     161
+    ]
+   ],
+   "rep_generator_blocks": [
+    [
+     [
+      0,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      8,
+      2,
+      8
+     ],
+     [
+      5,
+      3,
+      7
+     ]
+    ],
+    [
+     [
+      7,
+      1,
+      2
+     ],
+     [
+      3,
+      7,
+      8
+     ]
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+q=4: lines 273, Baer sublines 18564 (expected 18564), time 31s
+sublines compatible with the points: 11520 time 96s
+RESULT pts q=4 npts=2: number of MSRD systems {q-1 Baer sublines} + e_1..e_2 (definition): 3840   time 147s
+q=4: lines 273, Baer sublines 18564 (expected 18564), time 27s
+sublines compatible with the points: 4950 time 76s
+RESULT pts q=4 npts=3: number of MSRD systems {q-1 Baer sublines} + e_1..e_3 (definition): 0   time 83s
+exit 0

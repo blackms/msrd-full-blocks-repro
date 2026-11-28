@@ -1,0 +1,5 @@
+(q,m)=(2,6) Q=64 theta=63: q-polynomials enumerated 68719476736; bijective with theta distinct values f(x)/x: 126
+distinct point sets: 1
+exact covers of F^* by 1 sets (unordered): 1; point sets used: 1 (norm classes among them: 1); f in covers: 126; monomials delta*x^(q^s), gcd(s,m)=1 among them: 126; expected (Q-1)*phi(m)
+VERDICT: LEMMA L HOLDS at this (q,m)
+1737.84s

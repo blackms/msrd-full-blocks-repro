@@ -1,0 +1,5 @@
+(q,m)=(3,4): normalised systems 160 = 2 x (Q-1)  -> round-2 'normal forms': LRS 2, TM-only 0, LRS&TM 0, other 0; systems with non-constant s_n or t_n: 0; extendable by a third point: {}
+   explicit constructions -> type found in the enumeration: {('LRS(points 0,inf)', 1): 'LRS', ('TM(point inf removed)', 1): 'not of normal form (not MSRD with these two points)', ('TM(point 0 removed)', 1): 'NOT among the MSRD systems', ('LRS(points 0,inf)', 3): 'LRS', ('TM(point inf removed)', 3): 'not of normal form (not MSRD with these two points)', ('TM(point 0 removed)', 3): 'NOT among the MSRD systems'}
+   [32.8s]
+t=33s
+exit 0

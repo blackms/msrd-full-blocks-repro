@@ -1,0 +1,28 @@
+(q,m)=(2,2): normalised systems 3 = 1 x (Q-1)  -> round-2 'normal forms': LRS 1, TM-only 0, LRS&TM 0, other 0; systems with non-constant s_n or t_n: 0; extendable by a third point: {}
+   explicit constructions -> type found in the enumeration: {('LRS(points 0,inf)', 1): 'LRS'}
+   [0.0s]
+(q,m)=(3,2): normalised systems 24 = 3 x (Q-1)  -> round-2 'normal forms': LRS 1, TM-only 0, LRS&TM 0, other 2; systems with non-constant s_n or t_n: 0; extendable by a third point: {}
+   explicit constructions -> type found in the enumeration: {('LRS(points 0,inf)', 1): 'LRS'}
+   merging the two points into <e_1, c e_2>_Fq gives an MSRD (2,2,2)-type system for some c: {'LRS': 8, 'other': 16} of {'LRS': 8, 'TM': 0, 'LRS&TM': 0, 'other': 16}
+   [0.0s]
+(q,m)=(4,2): normalised systems 15 = 1 x (Q-1)  -> round-2 'normal forms': LRS 1, TM-only 0, LRS&TM 0, other 0; systems with non-constant s_n or t_n: 0; extendable by a third point: {}
+   explicit constructions -> type found in the enumeration: {('LRS(points 0,inf)', 1): 'LRS'}
+   [0.0s]
+(q,m)=(5,2): normalised systems 24 = 1 x (Q-1)  -> round-2 'normal forms': LRS 1, TM-only 0, LRS&TM 0, other 0; systems with non-constant s_n or t_n: 0; extendable by a third point: {}
+   explicit constructions -> type found in the enumeration: {('LRS(points 0,inf)', 1): 'LRS'}
+   [0.2s]
+(q,m)=(2,3): normalised systems 14 = 2 x (Q-1)  -> round-2 'normal forms': LRS 0, TM-only 0, LRS&TM 2, other 0; systems with non-constant s_n or t_n: 0; extendable by a third point: {'LRS&TM': 2.0}
+   explicit constructions -> type found in the enumeration: {('LRS(points 0,inf)', 1): 'LRS&TM', ('TM(point inf removed)', 1): 'LRS&TM', ('TM(point 0 removed)', 1): 'LRS&TM', ('LRS(points 0,inf)', 2): 'LRS&TM', ('TM(point inf removed)', 2): 'LRS&TM', ('TM(point 0 removed)', 2): 'LRS&TM'}
+   [0.0s]
+(q,m)=(3,3): normalised systems 52 = 2 x (Q-1)  -> round-2 'normal forms': LRS 2, TM-only 0, LRS&TM 0, other 0; systems with non-constant s_n or t_n: 0; extendable by a third point: {}
+   explicit constructions -> type found in the enumeration: {('LRS(points 0,inf)', 1): 'LRS', ('TM(point inf removed)', 1): 'NOT among the MSRD systems', ('TM(point 0 removed)', 1): 'NOT among the MSRD systems', ('LRS(points 0,inf)', 2): 'LRS', ('TM(point inf removed)', 2): 'NOT among the MSRD systems', ('TM(point 0 removed)', 2): 'NOT among the MSRD systems'}
+   [0.1s]
+(q,m)=(2,4): normalised systems 30 = 2 x (Q-1)  -> round-2 'normal forms': LRS 2, TM-only 0, LRS&TM 0, other 0; systems with non-constant s_n or t_n: 0; extendable by a third point: {}
+   explicit constructions -> type found in the enumeration: {('LRS(points 0,inf)', 1): 'LRS', ('TM(point inf removed)', 1): 'not of normal form (not MSRD with these two points)', ('TM(point 0 removed)', 1): 'NOT among the MSRD systems', ('LRS(points 0,inf)', 3): 'LRS', ('TM(point inf removed)', 3): 'not of normal form (not MSRD with these two points)', ('TM(point 0 removed)', 3): 'NOT among the MSRD systems'}
+   [0.0s]
+(q,m)=(2,5): normalised systems 372 = 12 x (Q-1)  -> round-2 'normal forms': LRS 4, TM-only 8, LRS&TM 0, other 0; systems with non-constant s_n or t_n: 0; extendable by a third point: {'LRS': 4.0, 'TM': 8.0}
+   explicit constructions -> type found in the enumeration: {('LRS(points 0,inf)', 1): 'LRS', ('TM(point inf removed)', 1): 'TM', ('TM(point 0 removed)', 1): 'TM', ('LRS(points 0,inf)', 2): 'LRS', ('TM(point inf removed)', 2): 'TM', ('TM(point 0 removed)', 2): 'TM', ('LRS(points 0,inf)', 3): 'LRS', ('TM(point inf removed)', 3): 'TM', ('TM(point 0 removed)', 3): 'TM', ('LRS(points 0,inf)', 4): 'LRS', ('TM(point inf removed)', 4): 'TM', ('TM(point 0 removed)', 4): 'TM'}
+   [6.9s]
+(q,m)=(4,3): normalised systems 378 = 6 x (Q-1)  -> round-2 'normal forms': LRS 2, TM-only 4, LRS&TM 0, other 0; systems with non-constant s_n or t_n: 0; extendable by a third point: {'LRS': 2.0, 'TM': 4.0}
+   explicit constructions -> type found in the enumeration: {('LRS(points 0,inf)', 1): 'LRS', ('TM(point inf removed)', 1): 'TM', ('TM(point 0 removed)', 1): 'TM', ('LRS(points 0,inf)', 2): 'LRS', ('TM(point inf removed)', 2): 'TM', ('TM(point 0 removed)', 2): 'TM'}
+   [23.3s]

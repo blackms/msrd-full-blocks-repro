@@ -1,0 +1,20 @@
+# s=2: classes of F tested 1, classes in L: 1
+SYSTEM s=3 f=(7,0,7) g=(7,1,7)   [coefficients of x^(2^i) as logs, 7 = zero]
+SYSTEM s=3 f=(7,0,7) g=(7,2,7)   [coefficients of x^(2^i) as logs, 7 = zero]
+SYSTEM s=3 f=(7,0,7) g=(7,3,7)   [coefficients of x^(2^i) as logs, 7 = zero]
+SYSTEM s=3 f=(7,0,7) g=(7,4,7)   [coefficients of x^(2^i) as logs, 7 = zero]
+SYSTEM s=3 f=(7,0,7) g=(7,5,7)   [coefficients of x^(2^i) as logs, 7 = zero]
+# profile (3,2), k = 4 over F_8 (q = 2): 12 normal forms (f,g)
+projective points swept: 585
+weight distribution (number of non-zero codewords): 2: 203 3: 994 4: 2030 5: 868
+minimum sum-rank distance d = 2, Singleton N-k+1 = 2, MSRD: YES
+# field F_16 = F_2[w]/(w^4 = 1*w^0 + 1*w^1), q = 2, m = 4, elements printed as logs of w (Z = zero)
+# s=1: classes of F tested 17, classes in L: 2
+# s=3: classes of F tested 17, classes in L: 2
+# profile (4,2), k = 4 over F_16 (q = 2): 0 normal forms (f,g)
+# field F_32 = F_2[w]/(w^5 = 1*w^0 + 1*w^2), q = 2, m = 5, elements printed as logs of w (Z = zero)
+# s=1: classes of F tested 1057, classes in L: 3
+# s=2: classes of F tested 1057, classes in L: 3
+# s=3: classes of F tested 1057, classes in L: 3
+# s=4: classes of F tested 1057, classes in L: 3
+# profile (5,2), k = 4 over F_32 (q = 2): 0 normal forms (f,g)

@@ -1,0 +1,9 @@
+cases: 38508 mismatches: 0
+example K = qm, N = 2qm at (q,m) = (3,3): [2, 3, 4, 5, 6, 7, 8]
+(q,m) = (2,2): non-trivial (K,N) with >= q full blocks not excluded by Cor. B': []
+(q,m) = (2,3): non-trivial (K,N) with >= q full blocks not excluded by Cor. B': []
+(q,m) = (3,2): non-trivial (K,N) with >= q full blocks not excluded by Cor. B': [(3, 6)]
+(q,m) = (3,3): non-trivial (K,N) with >= q full blocks not excluded by Cor. B': []
+(q,m) = (4,2): non-trivial (K,N) with >= q full blocks not excluded by Cor. B': [(4, 8)]
+(q,m) = (4,3): non-trivial (K,N) with >= q full blocks not excluded by Cor. B': [(5, 12), (6, 12), (7, 12), (6, 13), (7, 13), (7, 14)]
+(q,m) = (5,2): non-trivial (K,N) with >= q full blocks not excluded by Cor. B': [(4, 10), (5, 10), (6, 10), (5, 11), (6, 11), (6, 12)]

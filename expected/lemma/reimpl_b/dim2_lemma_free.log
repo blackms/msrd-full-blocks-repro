@@ -1,0 +1,45 @@
+== (q,m)=(2,2)
+  scattered f with c_0 = 0: 3 of 4
+  distinct point sets D (translates, avoiding 0): 1; maps: 3
+  exact covers of F^* by q-1 scattered sets: 1
+  |P0| = 3 (lemma predicts 3); all monomial with gcd(s,m)=1: True; norms distinct: True; 0.0s
+== (q,m)=(2,3)
+  scattered f with c_0 = 0: 14 of 64
+  distinct point sets D (translates, avoiding 0): 1; maps: 14
+  exact covers of F^* by q-1 scattered sets: 1
+  |P0| = 14 (lemma predicts 14); all monomial with gcd(s,m)=1: True; norms distinct: True; 0.0s
+== (q,m)=(2,4)
+  scattered f with c_0 = 0: 30 of 4096
+  distinct point sets D (translates, avoiding 0): 1; maps: 30
+  exact covers of F^* by q-1 scattered sets: 1
+  |P0| = 30 (lemma predicts 30); all monomial with gcd(s,m)=1: True; norms distinct: True; 0.0s
+== (q,m)=(2,5)
+  scattered f with c_0 = 0: 124 of 1048576
+  distinct point sets D (translates, avoiding 0): 1; maps: 124
+  exact covers of F^* by q-1 scattered sets: 1
+  |P0| = 124 (lemma predicts 124); all monomial with gcd(s,m)=1: True; norms distinct: True; 6.1s
+== (q,m)=(3,2)
+  scattered f with c_0 = 0: 8 of 9
+  distinct point sets D (translates, avoiding 0): 10; maps: 40
+  exact covers of F^* by q-1 scattered sets: 1
+  |P0| = 16 (lemma predicts 16); all monomial with gcd(s,m)=1: True; norms distinct: True; 0.0s
+== (q,m)=(3,3)
+  scattered f with c_0 = 0: 390 of 729
+  distinct point sets D (translates, avoiding 0): 210; maps: 5460
+  exact covers of F^* by q-1 scattered sets: 1
+  |P0| = 676 (lemma predicts 676); all monomial with gcd(s,m)=1: True; norms distinct: True; 0.0s
+== (q,m)=(4,2)
+  scattered f with c_0 = 0: 15 of 16
+  distinct point sets D (translates, avoiding 0): 33; maps: 165
+  exact covers of F^* by q-1 scattered sets: 1
+  |P0| = 125 (lemma predicts 125); all monomial with gcd(s,m)=1: True; norms distinct: True; 0.0s
+== (q,m)=(5,2)
+  scattered f with c_0 = 0: 24 of 25
+  distinct point sets D (translates, avoiding 0): 76; maps: 456
+  exact covers of F^* by q-1 scattered sets: 1
+  |P0| = 1296 (lemma predicts 1296); all monomial with gcd(s,m)=1: True; norms distinct: True; 0.0s
+== (q,m)=(4,3)
+  scattered f with c_0 = 0: 2772 of 4096
+  distinct point sets D (translates, avoiding 0): 2838; maps: 119196
+  exact covers of F^* by q-1 scattered sets: 1
+  |P0| = 74088 (lemma predicts 74088); all monomial with gcd(s,m)=1: True; norms distinct: True; 0.6s

@@ -1,0 +1,5 @@
+# field F_64 = F_2[w]/(w^6 = 1*w^0 + 1*w^1), q = 4, m = 3, elements printed as logs of w (Z = zero)
+# file ../out/sys_tri_4_3.txt: k = 3, t = 6, profile (3,3,3,1,1,1), N = 12
+projective points swept: 4161
+weight distribution (number of non-zero codewords): 10: 99414 11: 59535 12: 103194
+minimum sum-rank distance d = 10, Singleton N-k+1 = 10, MSRD: YES

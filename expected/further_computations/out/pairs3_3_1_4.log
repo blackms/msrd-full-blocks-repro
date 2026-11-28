@@ -1,0 +1,9 @@
+# field F_81 = F_3[w]/(w^4 = 1*w^0 + 1*w^1), q = 3, m = 4, elements printed as logs of w (Z = zero)
+# pairs3: two monomial blocks + points e1,e2 (ghost e3); samples K=96; part 0/1
+SOL s1=1 t1=3 s2=1 t2=3 nu=1 logb=53 normclass_b=1
+SOL s1=3 t1=1 s2=3 t2=1 nu=1 logb=77 normclass_b=1
+# candidates 160, survivors of sample test 10, solutions 2
+
+real	0m0.003s
+user	0m0.002s
+sys	0m0.000s

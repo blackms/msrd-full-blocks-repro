@@ -1,0 +1,10 @@
+field F_3^4: x^4 = -(2,1,0,0) [low coefficients c_0..c_{m-1}]
+(q,m,k) = (3,4,3), Q = 81, classes of F^*/F_q^* = 40, normalisation = 1
+candidates with zero x-coefficient: 531440; scattered (set S): 70560
+scattered q-polynomials in all (set S~ = S + F x): 5715360
+first-block polynomials f_1 examined: 882
+pairs (f_1,g_1) with all F_q-combinations scattered: 1434876
+candidate systems after the value-set conditions on f, g: 1510400
+candidates passing the pruning on all F_q-directions (given the complete test): 128640
+MSRD systems (complete test on all hyperplanes): 0
+OMP_NUM_THREADS=4 ./code/thmA_k3 3 4 1  140.56s user 0.07s system 100% cpu 2:20.58 total

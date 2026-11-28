@@ -1,0 +1,4 @@
+F_16, q=2, m=4: 4369 points / hyperplanes
+hyperplane U-weights histogram: {0: 1344, 1: 2520, 2: 490, 3: 15}
+admissible single points: 1344
+admissible pairs of points: 1344  admissible triples (MSRD systems (m,1,1,1), k=4): 0

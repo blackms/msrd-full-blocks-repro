@@ -1,0 +1,7 @@
+q = 4  Baer sublines of PG(1,Q): 68 (expected 68 )
+sublines disjoint from the standard one: 12
+orbit representatives for S_3: 1
+matrices M with M, M-I invertible: 57136
+  S3 rep done; candidates so far 25 solutions 0 time 0s
+RESULT q=4: candidates passing the necessary conditions: 25; MSRD systems (definition): 0
+<root>/.venv/bin/python c1_fullq_dim4.py 2 2  1.23s user 0.02s system 77% cpu 1.615 total

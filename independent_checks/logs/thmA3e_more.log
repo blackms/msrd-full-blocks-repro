@@ -1,0 +1,18 @@
+(q,m)=(3,4) Q=81, nb=2 blocks of rank m next to a block of rank 2, dimension 3; scattered q-polys: 5715360 of 43046721
+distinct value sets: 71442; lying in a 2-clique of pairwise disjoint value sets: 162
+q-polys kept: 12960
+normalised first blocks: 12480; tuples passing all pencil conditions: 0; MSRD systems (all hyperplanes checked): 0
+normalised first blocks that alone already have a hyperplane of weight > 2 (exact scan): 12480 of 12480
+rejected by an exhibited hyperplane containing a block: 0 of 0
+VERDICT: NO SYSTEM
+13.13s 884016KB
+(q,m)=(5,3) Q=125, nb=4 blocks of rank m next to a block of rank 2, dimension 3; scattered q-polys: 1472500 of 1953125
+distinct value sets: 23750; lying in a 4-clique of pairwise disjoint value sets: 500
+q-polys kept: 31000
+normalised first blocks: 29760; tuples passing all pencil conditions: 0; MSRD systems (all hyperplanes checked): 0
+normalised first blocks that alone already have a hyperplane of weight > 2 (exact scan): 29760 of 29760
+rejected by an exhibited hyperplane containing a block: 0 of 0
+VERDICT: NO SYSTEM
+35.79s 192984KB
+Command terminated by signal 15
+569.71s 9520KB

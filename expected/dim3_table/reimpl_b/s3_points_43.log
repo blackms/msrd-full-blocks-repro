@@ -1,0 +1,18 @@
+== (q,m)=(4,3) mode=points
+  scattered f with c_0 = 0: 2772 of 4096
+  distinct point sets D (translates, avoiding 0): 2838; maps: 119196
+  exact covers of F^* by q-1 scattered sets: 1
+  first-column reps: 8 (orbit sizes [9261]); second-column rows: 444528
+   rep ((1, 1), (58, 1), (59, 1)): survivors 189
+   rep ((1, 1), (58, 1), (59, 2)): survivors 0
+   rep ((1, 1), (58, 2), (59, 1)): survivors 0
+   rep ((1, 1), (58, 2), (59, 2)): survivors 0
+   rep ((1, 2), (58, 1), (59, 1)): survivors 0
+   rep ((1, 2), (58, 1), (59, 2)): survivors 0
+   rep ((1, 2), (58, 2), (59, 1)): survivors 0
+   rep ((1, 2), (58, 2), (59, 2)): survivors 189
+  normalised MSRD systems (first column = representative): 378; total over all first columns (ordered blocks): 3500658; time 9.4s
+  definition-level re-check of 40 survivors: failures = 0
+  third-point sets (set -> #systems): {((0, 0, 1),): 378}
+  example with third point: F=((0, 4, 0), (0, 1, 0), (0, 2, 0)) G=((0, 0, 5), (0, 0, 4), (0, 0, 6)) P=(0, 0, 1)  definition-level MSRD: True
+  done in 24.0s

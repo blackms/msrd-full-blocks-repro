@@ -1,0 +1,12 @@
+{
+ "program": "msrdA.c", "q": 7, "Q": 49, "modulus_code": 1, "points": 2451, "sublines": 857850,
+ "mode": "full", "W": 6, "w": 2, "tmax": 7, "admissible_B2": 605052, "level2_nodes": 100842,
+ "N": {"2": 100842, "3": 33328785, "4": 13451531, "5": 2017192, "6": 403554},
+ "maximal": {"2": 0, "3": 20823873, "4": 9417499, "5": 0, "6": 403554},
+ "hash_sum": {"2": "2061020ebf4e7cdb", "3": "c448f0e8c5c3dc29", "4": "4ce6046e2af0edae", "5": "4491221564fb1c9f", "6": "b7eefeba4f34bca2"},
+ "hash_xor": {"2": "7ad5c1e8d065c503", "3": "9210680861fc379d", "4": "1ec303c1a8cae8de", "5": "05a1dec7cec1bd2f", "6": "44de3c9e9b4f93b0"},
+ "maxhash_sum": {"2": "0000000000000000", "3": "f456acaf7eeca401", "4": "a4e56af258b62c95", "5": "0000000000000000", "6": "b7eefeba4f34bca2"},
+ "maxhash_xor": {"2": "0000000000000000", "3": "6150c4ca53d984cd", "4": "9d6d5083f6f482f5", "5": "0000000000000000", "6": "44de3c9e9b4f93b0"},
+ "full_filters": 100843, "list_filters": 49201062, "collected_size_ge": 7, "collected": 0,
+ "geometry_s": 0.12, "cpu_s": 266.00
+}

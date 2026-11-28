@@ -1,0 +1,14 @@
+(q,m)=(7,3) e=2: lines 117306, block types per norm [684, 684, 684, 684, 684, 684], time 1308s
+RESULT (q,m)=(7,3), profile (m^{q-1},1^2), dim 3: solutions in normal form (b_1 = 1): 2; LRS-type: 2; others: 0; nodes 508; time 1309s
+   exponent pattern (s_n,t_n): ((1, 2), (1, 2), (1, 2), (1, 2), (1, 2), (1, 2))  count 1
+   exponent pattern (s_n,t_n): ((2, 1), (2, 1), (2, 1), (2, 1), (2, 1), (2, 1))  count 1
+   validated from the definition (all lines): 2 systems
+exit 0 for 7 1 3 2
+(q,m)=(3,5) e=2: lines 58806, block types per norm [2904, 2904], time 755s
+RESULT (q,m)=(3,5), profile (m^{q-1},1^2), dim 3: solutions in normal form (b_1 = 1): 4; LRS-type: 4; others: 0; nodes 16; time 755s
+   exponent pattern (s_n,t_n): ((1, 4), (1, 4))  count 1
+   exponent pattern (s_n,t_n): ((2, 3), (2, 3))  count 1
+   exponent pattern (s_n,t_n): ((3, 2), (3, 2))  count 1
+   exponent pattern (s_n,t_n): ((4, 1), (4, 1))  count 1
+   validated from the definition (all lines): 3 systems
+exit 0 for 3 1 5 2

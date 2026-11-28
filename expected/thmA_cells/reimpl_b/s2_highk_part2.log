@@ -1,0 +1,3 @@
+(q,m,k)=(3,3,3): |P0|=676, DFS nodes per depth [1, 4, 288], MSRD systems with q-1 full blocks + block of rank k-1: 0   [0.4s]
+(q,m,k)=(3,3,4): |P0|=676, DFS nodes per depth [1, 4, 288, 5184], MSRD systems with q-1 full blocks + block of rank k-1: 0   [214.5s]
+(q,m,k)=(4,2,3): |P0|=125, DFS nodes per depth [1, 1, 48], MSRD systems with q-1 full blocks + block of rank k-1: 0   [0.0s]

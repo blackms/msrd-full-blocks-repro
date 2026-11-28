@@ -1,0 +1,14 @@
+q=3: Baer sublines of PG(2,9): 2730 (expected 2730)  [0.8s]
+   sublines compatible with B_1: 972
+   MSRD systems of 2 sublines containing B_1: 972  [0.8s]
+   lines concurrent: 972, not concurrent: 0
+   (concurrent, #points that can be added, two points can be added) -> #systems: {(True, 4, True): 972}
+   [0.8s]
+q=4: Baer sublines of PG(2,16): 18564 (expected 18564)  [24.1s]
+   sublines compatible with B_1: 9216
+   MSRD systems of 3 sublines containing B_1: 32256  [26.4s]
+   number of completions B_3 per compatible B_2 (value -> #B_2): {7: 9216}; B_2 with no completion: 0
+   lines concurrent: 23040, not concurrent: 9216
+   (concurrent, #points that can be added, two points can be added) -> #systems: {(True, 2, True): 23040, (False, 0, False): 9216}
+   per B_2: (concurrent completions, non-concurrent completions) -> #B_2: {(5, 2): 9216}
+   [27.2s]

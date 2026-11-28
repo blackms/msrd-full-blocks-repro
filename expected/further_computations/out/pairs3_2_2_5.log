@@ -1,0 +1,31 @@
+# field F_1024 = F_2[w]/(w^10 = 1*w^0 + 1*w^3), q = 4, m = 5, elements printed as logs of w (Z = zero)
+# pairs3: two monomial blocks + points e1,e2 (ghost e3); samples K=96; part 0/1
+SOL s1=1 t1=2 s2=1 t2=2 nu=1 logb=5 normclass_b=2
+SOL s1=1 t1=2 s2=1 t2=2 nu=2 logb=10 normclass_b=1
+SOL s1=1 t1=3 s2=1 t2=3 nu=1 logb=362 normclass_b=2
+SOL s1=1 t1=3 s2=1 t2=3 nu=2 logb=724 normclass_b=1
+SOL s1=1 t1=4 s2=1 t2=4 nu=1 logb=767 normclass_b=2
+SOL s1=1 t1=4 s2=1 t2=4 nu=2 logb=511 normclass_b=1
+SOL s1=2 t1=1 s2=2 t2=1 nu=1 logb=614 normclass_b=2
+SOL s1=2 t1=1 s2=2 t2=1 nu=2 logb=205 normclass_b=1
+SOL s1=2 t1=3 s2=2 t2=3 nu=1 logb=959 normclass_b=2
+SOL s1=2 t1=3 s2=2 t2=3 nu=2 logb=895 normclass_b=1
+SOL s1=2 t1=4 s2=2 t2=4 nu=1 logb=17 normclass_b=2
+SOL s1=2 t1=4 s2=2 t2=4 nu=2 logb=34 normclass_b=1
+SOL s1=3 t1=1 s2=3 t2=1 nu=1 logb=65 normclass_b=2
+SOL s1=3 t1=1 s2=3 t2=1 nu=2 logb=130 normclass_b=1
+SOL s1=3 t1=2 s2=3 t2=2 nu=1 logb=1007 normclass_b=2
+SOL s1=3 t1=2 s2=3 t2=2 nu=2 logb=991 normclass_b=1
+SOL s1=3 t1=4 s2=3 t2=4 nu=1 logb=410 normclass_b=2
+SOL s1=3 t1=4 s2=3 t2=4 nu=2 logb=820 normclass_b=1
+SOL s1=4 t1=1 s2=4 t2=1 nu=1 logb=1019 normclass_b=2
+SOL s1=4 t1=1 s2=4 t2=1 nu=2 logb=1015 normclass_b=1
+SOL s1=4 t1=2 s2=4 t2=2 nu=1 logb=662 normclass_b=2
+SOL s1=4 t1=2 s2=4 t2=2 nu=2 logb=301 normclass_b=1
+SOL s1=4 t1=3 s2=4 t2=3 nu=1 logb=257 normclass_b=2
+SOL s1=4 t1=3 s2=4 t2=3 nu=2 logb=514 normclass_b=1
+# candidates 196416, survivors of sample test 24, solutions 24
+
+real	0m0.134s
+user	0m0.133s
+sys	0m0.001s

@@ -1,0 +1,12 @@
+q=3: points/lines 91, Baer sublines 2730 (30 per line)  [0.4s]
+candidates compatible with B_0: 972
+B_1 representatives: 972
+q=3, t=3: ordered completions (B_1..B_2) over ALL B_1: 972  [0.6s]
+q=3: points/lines 91, Baer sublines 2730 (30 per line)  [0.4s]
+candidates compatible with B_0: 972
+B_1 representatives: 2
+  B_1 rep 288: candidates for B_2: 1; ordered completions to t=3 blocks: 1  [0.4s]
+  B_1 rep 289: candidates for B_2: 1; ordered completions to t=3 blocks: 1  [0.4s]
+q=3, t=3: ordered completions (B_1..B_2) over B_1 representatives: 2  [0.4s]
+  B_1 rep 289: candidates for B_2: 1; ordered completions to t=4 blocks: 0  [0.3s]
+q=3, t=4: ordered completions (B_1..B_3) over B_1 representatives: 0  [0.3s]

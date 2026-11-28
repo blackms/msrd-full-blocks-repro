@@ -1,0 +1,11 @@
+<root>/audit2/code/s2_highk.py:3: SyntaxWarning: invalid escape sequence '\ '
+  F_q^{k-1} \ 0, where V has weight k-2): every F_q-combination (sum_j lambda_j f_{i,j})_i is a two-dimensional
+(q,m,k)=(2,2,3): |P0|=3, DFS nodes per depth [1, 1, 2], MSRD systems with q-1 full blocks + block of rank k-1: 2   [0.0s]
+(q,m,k)=(3,2,3): |P0|=16, DFS nodes per depth [1, 1, 12], MSRD systems with q-1 full blocks + block of rank k-1: 6   [0.0s]
+(q,m,k)=(2,3,3): |P0|=14, DFS nodes per depth [1, 2, 12], MSRD systems with q-1 full blocks + block of rank k-1: 0   [0.0s]
+(q,m,k)=(2,3,4): |P0|=14, DFS nodes per depth [1, 2, 12, 48], MSRD systems with q-1 full blocks + block of rank k-1: 0   [0.0s]
+(q,m,k)=(2,4,3): |P0|=30, DFS nodes per depth [1, 2, 28], MSRD systems with q-1 full blocks + block of rank k-1: 0   [0.0s]
+(q,m,k)=(2,4,4): |P0|=30, DFS nodes per depth [1, 2, 28, 336], MSRD systems with q-1 full blocks + block of rank k-1: 0   [1.2s]
+(q,m,k)=(2,4,5): |P0|=30, DFS nodes per depth [1, 2, 28, 336, 2688], MSRD systems with q-1 full blocks + block of rank k-1: 0   [213.3s]
+(q,m,k)=(2,5,3): |P0|=124, DFS nodes per depth [1, 4, 120], MSRD systems with q-1 full blocks + block of rank k-1: 0   [6.2s]
+(q,m,k)=(2,5,4): |P0|=124, DFS nodes per depth [1, 4, 120, 3360], MSRD systems with q-1 full blocks + block of rank k-1: 0   [133.6s]

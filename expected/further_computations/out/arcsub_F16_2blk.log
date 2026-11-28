@@ -1,0 +1,20 @@
+# field F_16 = F_2[w]/(w^4 = 1*w^0 + 1*w^1), q = 4, m = 2, elements printed as logs of w (Z = zero)
+# PG(3,16): 4369 points; block weights of planes: 0:2160 1:1800 2:399 3:10; nblk=2
+# run 0: sets containing the forced points, by total number of points: 1:1 2:210 3:525 4:200
+# run 1: sets containing the forced points, by total number of points: 1:1 2:210 3:525 4:200
+# run 2: sets containing the forced points, by total number of points: 1:1 2:210 3:525 4:200
+# run 3: sets containing the forced points, by total number of points: 1:1 2:210 3:525 4:200
+# run 4: sets containing the forced points, by total number of points: 1:1 2:210 3:525 4:200
+# run 5: sets containing the forced points, by total number of points: 1:1 2:210 3:525 4:200
+# run 6: sets containing the forced points, by total number of points: 1:1 2:210 3:525 4:200
+# run 7: sets containing the forced points, by total number of points: 1:1 2:210 3:525 4:200
+# run 8: sets containing the forced points, by total number of points: 1:1 2:210 3:525 4:200
+# run 9: sets containing the forced points, by total number of points: 1:1 2:210 3:525 4:200
+# run 10: sets containing the forced points, by total number of points: 1:1 2:210 3:525 4:200
+# run 11: sets containing the forced points, by total number of points: 1:1 2:210 3:525 4:200
+# run 12: sets containing the forced points, by total number of points: 1:1 2:210 3:525 4:200
+# run 13: sets containing the forced points, by total number of points: 1:1 2:210 3:525 4:200
+# run 14: sets containing the forced points, by total number of points: 1:1 2:210 3:525 4:200
+maximum number of points b = 4  (profile (2,2,1^4), k = 4, M = 14, Q+1 = 17)  [exhaustive]
+example (points as log vectors, -1 = zero): (0,1,0,1) (0,7,2,0) (0,6,8,2) (0,4,10,14)
+exit 0

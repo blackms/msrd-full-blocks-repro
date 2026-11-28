@@ -1,0 +1,9 @@
+q=3, m=2: (i) expansion = (-1)^m prod (Z-w) on 30 scattered g (18 monomial); (iii) proper principal minors vanish <=> monomial; (ii) prod p_i = Y^(q-1)+d for the norm partition: OK
+q=4, m=2: (i) expansion = (-1)^m prod (Z-w) on 30 scattered g (16 monomial); (iii) proper principal minors vanish <=> monomial; (ii) prod p_i = Y^(q-1)+d for the norm partition: OK
+q=5, m=2: (i) expansion = (-1)^m prod (Z-w) on 30 scattered g (18 monomial); (iii) proper principal minors vanish <=> monomial; (ii) prod p_i = Y^(q-1)+d for the norm partition: OK
+q=2, m=3: (i) expansion = (-1)^m prod (Z-w) on 30 scattered g (30 monomial); (iii) proper principal minors vanish <=> monomial; (ii) prod p_i = Y^(q-1)+d for the norm partition: OK
+q=3, m=3: (i) expansion = (-1)^m prod (Z-w) on 30 scattered g (15 monomial); (iii) proper principal minors vanish <=> monomial; (ii) prod p_i = Y^(q-1)+d for the norm partition: OK
+q=4, m=3: (i) expansion = (-1)^m prod (Z-w) on 30 scattered g (18 monomial); (iii) proper principal minors vanish <=> monomial; (ii) prod p_i = Y^(q-1)+d for the norm partition: OK
+q=2, m=4: (i) expansion = (-1)^m prod (Z-w) on 30 scattered g (30 monomial); (iii) proper principal minors vanish <=> monomial; (ii) prod p_i = Y^(q-1)+d for the norm partition: OK
+q=3, m=4: (i) expansion = (-1)^m prod (Z-w) on 30 scattered g (24 monomial); (iii) proper principal minors vanish <=> monomial; (ii) prod p_i = Y^(q-1)+d for the norm partition: OK
+q=2, m=5: (i) expansion = (-1)^m prod (Z-w) on 30 scattered g (30 monomial); (iii) proper principal minors vanish <=> monomial; (ii) prod p_i = Y^(q-1)+d for the norm partition: OK

@@ -1,0 +1,6 @@
+# field F_9 = F_3[w]/(w^2 = 1*w^0 + 1*w^1), q = 3, m = 2, elements printed as logs of w (Z = zero)
+# PG(3,9): 820 points; block weights of planes: 0:486 1:324 2:10 3:0; nblk=1
+# run 0: sets containing the forced points, by total number of points: 2:1 3:384 4:11520
+maximum number of points b = 4  (profile (2,1^4), k = 4, M = 8, Q+1 = 10)  [exhaustive]
+example (points as log vectors, -1 = zero): (-1,-1,0,-1) (-1,-1,-1,0) (0,1,0,0) (0,6,2,1)
+./arcsub 3 1 1 0  0.01s user 0.00s system 98% cpu 0.009 total

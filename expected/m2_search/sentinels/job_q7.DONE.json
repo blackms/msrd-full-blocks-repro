@@ -1,0 +1,10 @@
+{
+ "id": "job_q7",
+ "exit_code": 0,
+ "wall_s": 270.1,
+ "oom_kills": 0,
+ "memory_peak_gb": 0.14,
+ "command": "sh code/run_full_par.sh 7 7 2 6",
+ "ended_utc": "2026-11-27T22:35:51Z",
+ "cause": null
+}

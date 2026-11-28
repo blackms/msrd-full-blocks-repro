@@ -1,0 +1,67 @@
+{
+ "q": 3,
+ "Q": 9,
+ "modulus_code": 1,
+ "points": 91,
+ "sublines": 2730,
+ "mode": "orbit",
+ "tmax": 3,
+ "B1_codes": [
+  9,
+  81,
+  90,
+  99
+ ],
+ "admissible_B2": 972,
+ "num_orbits": 1,
+ "frobenius_used": true,
+ "sum_orbitsize_times_c": {
+  "2": 972,
+  "3": 972
+ },
+ "implied_N": {
+  "2": 972,
+  "3": 486
+ },
+ "orbits": [
+  {
+   "rep_codes": [
+    1,
+    109,
+    111,
+    116
+   ],
+   "orbit_size": 972,
+   "c": {
+    "2": 1,
+    "3": 1
+   },
+   "maximal": {
+    "3": 1
+   },
+   "collected": [
+    [
+     [
+      9,
+      81,
+      90,
+      99
+     ],
+     [
+      1,
+      109,
+      111,
+      116
+     ],
+     [
+      123,
+      128,
+      149,
+      160
+     ]
+    ]
+   ]
+  }
+ ],
+ "wall_s": 0.1
+}

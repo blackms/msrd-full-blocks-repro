@@ -1,0 +1,14 @@
+[1] q=2: definition == reformulation on 3859 random systems (277 MSRD among them)
+[1] q=3: definition == reformulation on 1488 random systems (253 MSRD among them)
+[1] q=4: definition == reformulation on 300 random systems (51 MSRD among them)
+[2] q=3 example: MSRD by definition: True | reformulation: True
+    every point of the union lies on exactly one tangent: True
+    block 0: tangents concurrent at N_0=(1, 0, 0); N on l_j (j=0,1,2): [False, True, True]; N = tau_j(l_i ^ l_j) for j != i: [True, True]
+    block 1: tangents concurrent at N_1=(0, 1, 0); N on l_j (j=0,1,2): [True, False, True]; N = tau_j(l_i ^ l_j) for j != i: [True, True]
+    block 2: tangents concurrent at N_2=(0, 0, 1); N on l_j (j=0,1,2): [True, True, False]; N = tau_j(l_i ^ l_j) for j != i: [True, True]
+[3] q=3: 2730 Baer sublines in PG(2,9) (expected 91*30 = 2730)
+    sublines compatible with the fixed B1: 972
+    solutions {B1,B2,B3} containing the fixed B1: 486; of the 'triangle + conjugate vertices' form: 486
+[4] q=3: triangle construction MSRD <=> c0*c1*c2 != 1 : True  (4 of 8 triples MSRD)
+[4] q=4: triangle construction MSRD <=> c0*c1*c2 != 1 : True  (18 of 27 triples MSRD)
+[4] q=5: triangle construction MSRD <=> c0*c1*c2 != 1 : True  (48 of 64 triples MSRD)

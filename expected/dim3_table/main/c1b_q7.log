@@ -1,0 +1,11 @@
+q = 7 Baer sublines: 350
+sublines disjoint from S_1: 105  orbit reps for S_3: 3
+matrices: 5527249 time 204s
+ S3 rep: matrices surviving S_2-free conditions: 1161905 time 230s
+   S2 done: candidates (S_j, M_j): 8165  solutions so far: 0 time 241s
+   S2 done: candidates (S_j, M_j): 8165  solutions so far: 0 time 252s
+   S2 done: candidates (S_j, M_j): 8165  solutions so far: 0 time 263s
+   S2 done: candidates (S_j, M_j): 8165  solutions so far: 0 time 273s
+   S2 done: candidates (S_j, M_j): 8165  solutions so far: 0 time 284s
+   S2 done: candidates (S_j, M_j): 8165  solutions so far: 0 time 295s
+q=7: NOT COMPLETED (stopped by hand after ~25 min: 6 S_2-cases of the first of 3 S_3-representatives done, 0 solutions so far) -- no information

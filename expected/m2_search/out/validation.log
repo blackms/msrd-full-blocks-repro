@@ -1,0 +1,218 @@
+{
+ "field_selfcheck": "ok (q = 3,4,5,7,8)",
+ "thm_6_18_example_q3": [
+  {
+   "a": 4,
+   "checker_MSRD": true,
+   "hyperplane": true,
+   "subline": true,
+   "d": 4,
+   "weight_distribution": {
+    "0": 1,
+    "4": 408,
+    "5": 96,
+    "6": 224
+   }
+  },
+  {
+   "a": 5,
+   "checker_MSRD": true,
+   "hyperplane": true,
+   "subline": true,
+   "d": 4,
+   "weight_distribution": {
+    "0": 1,
+    "4": 408,
+    "5": 96,
+    "6": 224
+   }
+  },
+  {
+   "a": 7,
+   "checker_MSRD": true,
+   "hyperplane": true,
+   "subline": true,
+   "d": 4,
+   "weight_distribution": {
+    "0": 1,
+    "4": 408,
+    "5": 96,
+    "6": 224
+   }
+  },
+  {
+   "a": 8,
+   "checker_MSRD": true,
+   "hyperplane": true,
+   "subline": true,
+   "d": 4,
+   "weight_distribution": {
+    "0": 1,
+    "4": 408,
+    "5": 96,
+    "6": 224
+   }
+  }
+ ],
+ "perturb_a_with_a4_ne_minus1": [
+  {
+   "a": 1,
+   "a^4": 1,
+   "checker_MSRD": false,
+   "hyperplane": false,
+   "subline": false,
+   "d": 3
+  },
+  {
+   "a": 2,
+   "a^4": 1,
+   "checker_MSRD": false,
+   "hyperplane": false,
+   "subline": false,
+   "d": 3
+  },
+  {
+   "a": 3,
+   "a^4": 1,
+   "checker_MSRD": false,
+   "hyperplane": false,
+   "subline": false,
+   "d": 3
+  },
+  {
+   "a": 6,
+   "a^4": 1,
+   "checker_MSRD": false,
+   "hyperplane": false,
+   "subline": false,
+   "d": 3
+  }
+ ],
+ "single_entry_perturbations_q3": {
+  "total": 144,
+  "still_MSRD": 0,
+  "fail": 144,
+  "criteria_disagreements": 0
+ },
+ "random_q3_t3": {
+  "n": 1500,
+  "msrd": 0,
+  "disagree": 0
+ },
+ "random_q3_t2": {
+  "n": 300,
+  "msrd": 99,
+  "disagree": 0
+ },
+ "random_q4_t3": {
+  "n": 150,
+  "msrd": 0,
+  "disagree": 0
+ },
+ "random_q4_t4": {
+  "n": 60,
+  "msrd": 0,
+  "disagree": 0
+ },
+ "remark_6_19_family": {
+  "4": [
+   {
+    "a": 1,
+    "norm": 1,
+    "norm^3==1": true,
+    "checker_MSRD": false,
+    "d": 3
+   },
+   {
+    "a": 2,
+    "norm": 6,
+    "norm^3==1": true,
+    "checker_MSRD": false,
+    "d": 3
+   },
+   {
+    "a": 4,
+    "norm": 7,
+    "norm^3==1": true,
+    "checker_MSRD": false,
+    "d": 3
+   }
+  ],
+  "5": [
+   {
+    "a": 1,
+    "norm": 1,
+    "norm^3==1": true,
+    "checker_MSRD": false,
+    "d": 3
+   },
+   {
+    "a": 2,
+    "norm": 4,
+    "norm^3==1": false,
+    "checker_MSRD": true,
+    "d": 4
+   },
+   {
+    "a": 5,
+    "norm": 2,
+    "norm^3==1": false,
+    "checker_MSRD": true,
+    "d": 4
+   },
+   {
+    "a": 6,
+    "norm": 3,
+    "norm^3==1": false,
+    "checker_MSRD": true,
+    "d": 4
+   }
+  ],
+  "7": [
+   {
+    "a": 1,
+    "norm": 1,
+    "norm^3==1": true,
+    "checker_MSRD": false,
+    "d": 3
+   },
+   {
+    "a": 2,
+    "norm": 4,
+    "norm^3==1": true,
+    "checker_MSRD": false,
+    "d": 3
+   },
+   {
+    "a": 3,
+    "norm": 2,
+    "norm^3==1": true,
+    "checker_MSRD": false,
+    "d": 3
+   },
+   {
+    "a": 9,
+    "norm": 5,
+    "norm^3==1": false,
+    "checker_MSRD": true,
+    "d": 4
+   },
+   {
+    "a": 10,
+    "norm": 3,
+    "norm^3==1": false,
+    "checker_MSRD": true,
+    "d": 4
+   },
+   {
+    "a": 17,
+    "norm": 6,
+    "norm^3==1": false,
+    "checker_MSRD": true,
+    "d": 4
+   }
+  ]
+ },
+ "ALL_OK": true
+}
+exit=0

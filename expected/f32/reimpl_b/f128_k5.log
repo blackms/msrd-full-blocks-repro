@@ -1,0 +1,12 @@
+s=1: torus-representatives tested 2130313; admissible single points (mod torus): 3  [10.9s]
+   admissible representatives: [[1, 0, 0, 0, 0], [0, 0, 1, 0, 0], [0, 0, 0, 0, 1]]
+   admissible points (all): 3
+   compatible pairs: 1; compatible triples (profile (7,1,1,1), K=5): 0; examples []
+s=2: torus-representatives tested 2130313; admissible single points (mod torus): 3  [10.4s]
+   admissible representatives: [[1, 0, 0, 0, 0], [0, 0, 1, 0, 0], [0, 0, 0, 0, 1]]
+   admissible points (all): 3
+   compatible pairs: 1; compatible triples (profile (7,1,1,1), K=5): 0; examples []
+s=3: torus-representatives tested 2130313; admissible single points (mod torus): 3  [9.7s]
+   admissible representatives: [[1, 0, 0, 0, 0], [0, 0, 1, 0, 0], [0, 0, 0, 0, 1]]
+   admissible points (all): 3
+   compatible pairs: 1; compatible triples (profile (7,1,1,1), K=5): 0; examples []

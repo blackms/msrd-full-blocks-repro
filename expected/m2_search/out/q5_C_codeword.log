@@ -1,0 +1,36 @@
+rank table built: 84630 blocks x 15625 codeword indices, 32s
+  rep 186: c={2: 1, 3: 57} maximal={} checks=169260 32s
+  rep 186: c={2: 1, 3: 57, 4: 9} maximal={3: 39} checks=4993170 40s
+  rep 186: c={2: 1, 3: 57, 4: 9} maximal={3: 39, 4: 9} checks=5754840 41s
+{
+ "q": 5,
+ "sublines_tested_per_node": 84630,
+ "codewords_per_test": 15624,
+ "codeword_valid_B2": 50000,
+ "expected_q^5(q-1)^2": 50000,
+ "H_orbits_on_valid_B2": 1,
+ "orbits": [
+  {
+   "rep_codes": [
+    1,
+    751,
+    755,
+    764,
+    768,
+    772
+   ],
+   "orbit_size": 50000,
+   "c": {
+    "2": 1,
+    "3": 57,
+    "4": 9
+   },
+   "maximal": {
+    "3": 39,
+    "4": 9
+   }
+  }
+ ],
+ "block_extension_tests": 5754840,
+ "wall_s": 40.8
+}

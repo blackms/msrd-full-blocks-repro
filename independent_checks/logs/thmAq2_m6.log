@@ -1,0 +1,12 @@
+q=2 m=6 k=3: normalised q-polys with f(x)/x injective on F^*: 126 (monomials: 126)
+tuples (f_1<...<f_2) passing (P): 3906; MSRD after checking all hyperplanes: 0
+VERDICT: NO SYSTEM
+24.85s
+q=2 m=6 k=4: normalised q-polys with f(x)/x injective on F^*: 126 (monomials: 126)
+tuples (f_1<...<f_3) passing (P): 78120; MSRD after checking all hyperplanes: 0
+VERDICT: NO SYSTEM
+26.66s
+q=2 m=6 k=5: normalised q-polys with f(x)/x injective on F^*: 126 (monomials: 126)
+tuples (f_1<...<f_4) passing (P): 1093680; MSRD after checking all hyperplanes: 0
+VERDICT: NO SYSTEM
+42.81s

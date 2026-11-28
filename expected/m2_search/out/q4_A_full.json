@@ -1,0 +1,12 @@
+{
+ "program": "msrdA.c", "q": 4, "Q": 16, "modulus_code": 3, "points": 273, "sublines": 18564,
+ "mode": "full", "W": 1, "w": 0, "tmax": 4, "admissible_B2": 9216, "level2_nodes": 9216,
+ "N": {"1": 1, "2": 9216, "3": 32256},
+ "maximal": {"1": 0, "2": 0, "3": 32256},
+ "hash_sum": {"1": "587cd57a0eaedb68", "2": "7bbf56e2d055c98d", "3": "5f8ef127ced500a8"},
+ "hash_xor": {"1": "587cd57a0eaedb68", "2": "393c5a71d8bce471", "3": "3cbbb76360ed40ce"},
+ "maxhash_sum": {"1": "0000000000000000", "2": "0000000000000000", "3": "5f8ef127ced500a8"},
+ "maxhash_xor": {"1": "0000000000000000", "2": "0000000000000000", "3": "3cbbb76360ed40ce"},
+ "full_filters": 9217, "list_filters": 32256, "collected_size_ge": 3, "collected": 32256,
+ "geometry_s": 0.00, "cpu_s": 0.07
+}

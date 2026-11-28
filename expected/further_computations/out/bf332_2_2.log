@@ -1,0 +1,12 @@
+# field F_64 = F_2[w]/(w^6 = 1*w^0 + 1*w^1), q = 4, m = 3, elements printed as logs of w (Z = zero)
+# s1=1 s2=1 nu=1: list sizes 42 x 42, two-block systems 51
+# s1=1 s2=1 nu=2: list sizes 42 x 42, two-block systems 51
+# s1=1 s2=2 nu=1: list sizes 0 x 0, two-block systems 0
+# s1=1 s2=2 nu=2: list sizes 0 x 0, two-block systems 0
+# s1=1: three full blocks + E: combinations 2601, MSRD 0
+# s1=2 s2=1 nu=1: list sizes 0 x 0, two-block systems 0
+# s1=2 s2=1 nu=2: list sizes 0 x 0, two-block systems 0
+# s1=2 s2=2 nu=1: list sizes 42 x 42, two-block systems 51
+# s1=2 s2=2 nu=2: list sizes 42 x 42, two-block systems 51
+# s1=2: three full blocks + E: combinations 2601, MSRD 0
+# total: two full blocks + E: 204 normal forms;  q-1 full blocks + E: 0

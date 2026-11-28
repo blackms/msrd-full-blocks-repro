@@ -1,0 +1,4 @@
+# field F_1024 = F_2[w]/(w^10 = 1*w^0 + 1*w^3), q = 4, m = 5, elements printed as logs of w (Z = zero)
+# mono5: two monomial blocks, dimension 5, points on coordinates 2,3,4; ghosts 0,1
+# list entries 48, joined 8, (candidate,support) pairs surviving 4e6 random hyperplanes: 2, passing all supports {0,1,p,p'} (sampling only!): 0
+exit 0

@@ -1,0 +1,23 @@
+cases 97850
+a1_amend mismatches: 1660 first: (2, 2, 4, 4)
+a1_fixed mismatches: 0 first: None
+a2 mismatches: 0 first: None
+b mismatches: 0 first: None
+c mismatches: 0 first: None
+d mismatches: 0 first: None
+d_dual_more mismatches: 0 first: None
+conseq mismatches: 0 first: None
+A3 mismatches: 0 first: None
+non-excluded non-trivial (q,m,K,N) with N>qm (i.e. genuinely mixed), small box:
+(2, 2) [] 
+(2, 3) [] 
+(2, 4) [] 
+(3, 2) [(3, 6)] 
+(3, 3) [] 
+(3, 4) [(6, 12)] 
+(4, 2) [(4, 8)] 
+(4, 3) [(5, 12), (6, 12), (7, 12), (6, 13), (7, 13), (7, 14)] 
+(4, 4) [(6, 16), (7, 16), (8, 16), (9, 16), (10, 16), (7, 17), (8, 17), (9, 17), (10, 17), (8, 18), (9, 18), (10, 18)] ...
+(5, 2) [(4, 10), (5, 10), (6, 10), (5, 11), (6, 11), (6, 12)] 
+(5, 3) [(5, 15), (6, 15), (7, 15), (8, 15), (9, 15), (10, 15), (6, 16), (7, 16), (8, 16), (9, 16), (10, 16), (7, 17)] ...
+(5, 4) [(6, 20), (7, 20), (8, 20), (9, 20), (10, 20), (11, 20), (12, 20), (13, 20), (14, 20), (7, 21), (8, 21), (9, 21)] ...

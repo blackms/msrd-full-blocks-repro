@@ -1,0 +1,7 @@
+q = 3: Q = 81, theta = 40. Control V: |L_V| = 40, points outside: 42, ordered pairs (P,R) making L_V a norm class: 2
+  W: deltas tested (N(delta) not in {0,1}): 40; scattered: 40; L_W a norm class w.r.t. some pair of outside points: 0
+q = 4: Q = 256, theta = 85. Control V: |L_V| = 85, points outside: 172, ordered pairs (P,R) making L_V a norm class: 2
+  W: deltas tested (N(delta) not in {0,1}): 170; scattered: 170; L_W a norm class w.r.t. some pair of outside points: 0
+q = 5: Q = 625, theta = 156. Control V: |L_V| = 156, points outside: 470, ordered pairs (P,R) making L_V a norm class: 2
+  W: deltas tested (N(delta) not in {0,1}): 6; scattered: 6; L_W a norm class w.r.t. some pair of outside points: 0
+<root>/.venv/bin/python code/u1_w.py  5.96s user 0.01s system 99% cpu 5.966 total

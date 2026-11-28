@@ -1,0 +1,18 @@
+(q,m)=(3,3) sigma=q^1: LRS_2 itself -> (norm, s) per block [(1, 2), (2, 2)];  dual of LRS_4 -> [(1, 1), (2, 1)]; s constant on the dual: True
+(q,m)=(3,3) sigma=q^2: LRS_2 itself -> (norm, s) per block [(1, 1), (2, 1)];  dual of LRS_4 -> [(1, 1), (2, 1)]; s constant on the dual: True
+(q,m)=(4,3) sigma=q^1: LRS_2 itself -> (norm, s) per block [(1, 2), (58, 2), (59, 2)];  dual of LRS_7 -> [(1, 1), (58, 1), (59, 1)]; s constant on the dual: True
+(q,m)=(4,3) sigma=q^2: LRS_2 itself -> (norm, s) per block [(1, 1), (58, 1), (59, 1)];  dual of LRS_7 -> [(1, 1), (58, 1), (59, 1)]; s constant on the dual: True
+(q,m)=(3,4) sigma=q^1: LRS_2 itself -> (norm, s) per block [(1, 3), (2, 3)];  dual of LRS_6 -> [(1, 3), (2, 3)]; s constant on the dual: True
+(q,m)=(3,4) sigma=q^3: LRS_2 itself -> (norm, s) per block [(1, 1), (2, 1)];  dual of LRS_6 -> [(1, 1), (2, 1)]; s constant on the dual: True
+(q,m)=(5,3) sigma=q^1: LRS_2 itself -> (norm, s) per block [(1, 2), (2, 2), (3, 2), (4, 2)];  dual of LRS_10 -> [(1, 1), (2, 1), (3, 1), (4, 1)]; s constant on the dual: True
+(q,m)=(5,3) sigma=q^2: LRS_2 itself -> (norm, s) per block [(1, 1), (2, 1), (3, 1), (4, 1)];  dual of LRS_10 -> [(1, 1), (2, 1), (3, 1), (4, 1)]; s constant on the dual: True
+(q,m)=(3,5) sigma=q^1: LRS_2 itself -> (norm, s) per block [(1, 4), (2, 4)];  dual of LRS_8 -> [(1, 1), (2, 1)]; s constant on the dual: True
+(q,m)=(3,5) sigma=q^2: LRS_2 itself -> (norm, s) per block [(1, 3), (2, 3)];  dual of LRS_8 -> [(1, 2), (2, 2)]; s constant on the dual: True
+(q,m)=(3,5) sigma=q^3: LRS_2 itself -> (norm, s) per block [(1, 2), (2, 2)];  dual of LRS_8 -> [(1, 2), (2, 2)]; s constant on the dual: True
+(q,m)=(3,5) sigma=q^4: LRS_2 itself -> (norm, s) per block [(1, 1), (2, 1)];  dual of LRS_8 -> [(1, 1), (2, 1)]; s constant on the dual: True
+(q,m)=(5,2) sigma=q^1: LRS_2 itself -> (norm, s) per block [(1, 1), (2, 1), (3, 1), (4, 1)];  dual of LRS_6 -> [(1, 1), (2, 1), (3, 1), (4, 1)]; s constant on the dual: True
+(q,m)=(4,2) sigma=q^1: LRS_2 itself -> (norm, s) per block [(1, 1), (6, 1), (7, 1)];  dual of LRS_4 -> [(1, 1), (6, 1), (7, 1)]; s constant on the dual: True
+(q,m)=(2,5) sigma=q^1: LRS_2 itself -> (norm, s) per block [(1, 4)];  dual of LRS_3 -> [(1, 1)]; s constant on the dual: True
+(q,m)=(2,5) sigma=q^2: LRS_2 itself -> (norm, s) per block [(1, 3)];  dual of LRS_3 -> [(1, 2)]; s constant on the dual: True
+(q,m)=(2,5) sigma=q^3: LRS_2 itself -> (norm, s) per block [(1, 2)];  dual of LRS_3 -> [(1, 2)]; s constant on the dual: True
+(q,m)=(2,5) sigma=q^4: LRS_2 itself -> (norm, s) per block [(1, 1)];  dual of LRS_3 -> [(1, 1)]; s constant on the dual: True

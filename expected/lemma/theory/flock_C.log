@@ -1,0 +1,7 @@
+[C] q=2, m=3: roots of det(D_g - diag(z^(q^j))) in F = {g(x)/x} for 40 random g (7 scattered); det(D_g) != 0 <=> g injective: True
+[C] q=3, m=2: roots of det(D_g - diag(z^(q^j))) in F = {g(x)/x} for 40 random g (34 scattered); det(D_g) != 0 <=> g injective: True
+[C] q=3, m=3: roots of det(D_g - diag(z^(q^j))) in F = {g(x)/x} for 40 random g (21 scattered); det(D_g) != 0 <=> g injective: True
+[C] q=4, m=3: roots of det(D_g - diag(z^(q^j))) in F = {g(x)/x} for 40 random g (31 scattered); det(D_g) != 0 <=> g injective: True
+[C] q=2, m=5: roots of det(D_g - diag(z^(q^j))) in F = {g(x)/x} for 40 random g (0 scattered); det(D_g) != 0 <=> g injective: True
+[C] q=3, m=4: roots of det(D_g - diag(z^(q^j))) in F = {g(x)/x} for 40 random g (3 scattered); det(D_g) != 0 <=> g injective: True
+[C] q=5, m=2: roots of det(D_g - diag(z^(q^j))) in F = {g(x)/x} for 40 random g (40 scattered); det(D_g) != 0 <=> g injective: True

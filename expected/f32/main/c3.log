@@ -1,0 +1,18 @@
+q=2 m=3 k=3 profile (3,1^3): N=6 kappa=3  MSRD(definition)=True  max hyperplane weight=2  M(n)=10  Q+1=9  
+     weight distribution of hyperplanes: [(0, 21), (1, 21), (2, 31)]
+q=2 m=5 k=3 profile (5,1^3): N=8 kappa=3  MSRD(definition)=True  max hyperplane weight=2  M(n)=34  Q+1=33  
+     weight distribution of hyperplanes: [(0, 341), (1, 465), (2, 251)]
+q=2 m=5 k=4 profile (5,1^4): N=9 kappa=4  MSRD(definition)=True  max hyperplane weight=3  M(n)=35  Q+1=33  <-- VIOLATES M <= Q+1 with kappa >= 4
+     weight distribution of hyperplanes: [(0, 8680), (1, 18910), (2, 5270), (3, 965)]
+q=2 m=5 k=5 profile (5,1^5): N=10 kappa=5  MSRD(definition)=True  max hyperplane weight=4  M(n)=36  Q+1=33  <-- VIOLATES M <= Q+1 with kappa >= 4
+     weight distribution of hyperplanes: [(0, 275745), (1, 575670), (2, 202740), (3, 25575), (4, 2671)]
+q=2 m=4 k=3 profile (4,1^3): N=7 kappa=3  MSRD(definition)=False  max hyperplane weight=3  M(n)=18  Q+1=17  
+q=2 m=4 k=4 profile (4,1^4): N=8 kappa=4  MSRD(definition)=False  max hyperplane weight=4  M(n)=19  Q+1=17  
+q=2 m=6 k=4 profile (6,1^4): N=10 kappa=4  MSRD(definition)=False  max hyperplane weight=5  M(n)=67  Q+1=65  
+q=2 m=7 k=3 profile (7,1^3): N=10 kappa=3  MSRD(definition)=True  max hyperplane weight=2  M(n)=130  Q+1=129  
+     weight distribution of hyperplanes: [(0, 5461), (1, 8001), (2, 3051)]
+q=2 m=7 k=4 profile (7,1^4): N=11 kappa=4  MSRD(definition)=False  max hyperplane weight=4  M(n)=131  Q+1=129  
+q=2 m=3 k=2 profile (3,1^2): N=5 kappa=2  MSRD(definition)=True  max hyperplane weight=1  M(n)=9  Q+1=9  
+     weight distribution of hyperplanes: [(1, 9)]
+q=2 m=9 k=3 profile (9,1^3): N=12 kappa=3  MSRD(definition)=True  max hyperplane weight=2  M(n)=514  Q+1=513  
+     weight distribution of hyperplanes: [(0, 87381), (1, 130305), (2, 44971)]

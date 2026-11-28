@@ -1,0 +1,51 @@
+[
+ {
+  "a": 1,
+  "norm": 1,
+  "norm^3==1": true,
+  "checker_MSRD": false,
+  "d": 3
+ },
+ {
+  "a": 2,
+  "norm": 24,
+  "norm^3==1": false,
+  "checker_MSRD": true,
+  "d": 4
+ },
+ {
+  "a": 3,
+  "norm": 23,
+  "norm^3==1": false,
+  "checker_MSRD": true,
+  "d": 4
+ },
+ {
+  "a": 4,
+  "norm": 15,
+  "norm^3==1": false,
+  "checker_MSRD": true,
+  "d": 4
+ },
+ {
+  "a": 5,
+  "norm": 25,
+  "norm^3==1": false,
+  "checker_MSRD": true,
+  "d": 4
+ },
+ {
+  "a": 8,
+  "norm": 14,
+  "norm^3==1": false,
+  "checker_MSRD": true,
+  "d": 4
+ },
+ {
+  "a": 9,
+  "norm": 22,
+  "norm^3==1": false,
+  "checker_MSRD": true,
+  "d": 4
+ }
+]

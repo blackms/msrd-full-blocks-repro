@@ -1,0 +1,74 @@
+== (q,m)=(2,2) mode=points
+  scattered f with c_0 = 0: 3 of 4
+  distinct point sets D (translates, avoiding 0): 1; maps: 3
+  exact covers of F^* by q-1 scattered sets: 1
+  first-column reps: 1 (orbit sizes [3]); second-column rows: 3
+  normalised MSRD systems (first column = representative): 3; total over all first columns (ordered blocks): 9; time 0.0s
+  definition-level re-check of 3 survivors: failures = 0
+  third-point sets (set -> #systems): {(): 3}
+  done in 0.0s
+== (q,m)=(2,3) mode=points
+  scattered f with c_0 = 0: 14 of 64
+  distinct point sets D (translates, avoiding 0): 1; maps: 14
+  exact covers of F^* by q-1 scattered sets: 1
+  first-column reps: 2 (orbit sizes [7]); second-column rows: 14
+  normalised MSRD systems (first column = representative): 14; total over all first columns (ordered blocks): 98; time 0.0s
+  definition-level re-check of 14 survivors: failures = 0
+  third-point sets (set -> #systems): {((0, 0, 1),): 14}
+  example with third point: F=((0, 1, 0),) G=((0, 0, 1),) P=(0, 0, 1)  definition-level MSRD: True
+  done in 0.0s
+== (q,m)=(2,4) mode=points
+  scattered f with c_0 = 0: 30 of 4096
+  distinct point sets D (translates, avoiding 0): 1; maps: 30
+  exact covers of F^* by q-1 scattered sets: 1
+  first-column reps: 2 (orbit sizes [15]); second-column rows: 30
+  normalised MSRD systems (first column = representative): 30; total over all first columns (ordered blocks): 450; time 0.0s
+  definition-level re-check of 30 survivors: failures = 0
+  third-point sets (set -> #systems): {(): 30}
+  done in 0.0s
+== (q,m)=(2,5) mode=points
+  scattered f with c_0 = 0: 124 of 1048576
+  distinct point sets D (translates, avoiding 0): 1; maps: 124
+  exact covers of F^* by q-1 scattered sets: 1
+  first-column reps: 4 (orbit sizes [31]); second-column rows: 124
+  normalised MSRD systems (first column = representative): 372; total over all first columns (ordered blocks): 11532; time 6.1s
+  definition-level re-check of 40 survivors: failures = 0
+  third-point sets (set -> #systems): {((0, 0, 1),): 372}
+  example with third point: F=((0, 1, 0, 0, 0),) G=((0, 0, 0, 0, 1),) P=(0, 0, 1)  definition-level MSRD: True
+  done in 7.0s
+== (q,m)=(3,2) mode=points
+  scattered f with c_0 = 0: 8 of 9
+  distinct point sets D (translates, avoiding 0): 10; maps: 40
+  exact covers of F^* by q-1 scattered sets: 1
+  first-column reps: 1 (orbit sizes [16]); second-column rows: 32
+  normalised MSRD systems (first column = representative): 24; total over all first columns (ordered blocks): 384; time 0.0s
+  definition-level re-check of 24 survivors: failures = 0
+  third-point sets (set -> #systems): {(): 24}
+  done in 0.0s
+== (q,m)=(3,3) mode=points
+  scattered f with c_0 = 0: 390 of 729
+  distinct point sets D (translates, avoiding 0): 210; maps: 5460
+  exact covers of F^* by q-1 scattered sets: 1
+  first-column reps: 4 (orbit sizes [169]); second-column rows: 1352
+  normalised MSRD systems (first column = representative): 52; total over all first columns (ordered blocks): 8788; time 0.0s
+  definition-level re-check of 40 survivors: failures = 0
+  third-point sets (set -> #systems): {(): 52}
+  done in 0.2s
+== (q,m)=(4,2) mode=points
+  scattered f with c_0 = 0: 15 of 16
+  distinct point sets D (translates, avoiding 0): 33; maps: 165
+  exact covers of F^* by q-1 scattered sets: 1
+  first-column reps: 1 (orbit sizes [125]); second-column rows: 750
+  normalised MSRD systems (first column = representative): 15; total over all first columns (ordered blocks): 1875; time 0.0s
+  definition-level re-check of 15 survivors: failures = 0
+  third-point sets (set -> #systems): {(): 15}
+  done in 0.0s
+== (q,m)=(5,2) mode=points
+  scattered f with c_0 = 0: 24 of 25
+  distinct point sets D (translates, avoiding 0): 76; maps: 456
+  exact covers of F^* by q-1 scattered sets: 1
+  first-column reps: 1 (orbit sizes [1296]); second-column rows: 31104
+  normalised MSRD systems (first column = representative): 24; total over all first columns (ordered blocks): 31104; time 0.1s
+  definition-level re-check of 24 survivors: failures = 0
+  third-point sets (set -> #systems): {(): 24}
+  done in 0.2s

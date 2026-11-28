@@ -1,0 +1,41 @@
+{
+ "q": 4,
+ "workers": 1,
+ "admissible_B2": 9216,
+ "cpu_s_total": 0.1,
+ "N": {
+  "1": 1,
+  "2": 9216,
+  "3": 32256
+ },
+ "maximal": {
+  "3": 32256
+ },
+ "hash_sum": {
+  "1": "587cd57a0eaedb68",
+  "2": "7bbf56e2d055c98d",
+  "3": "5f8ef127ced500a8"
+ },
+ "hash_xor": {
+  "1": "587cd57a0eaedb68",
+  "2": "393c5a71d8bce471",
+  "3": "3cbbb76360ed40ce"
+ },
+ "maxhash_sum": {
+  "3": "5f8ef127ced500a8"
+ },
+ "maxhash_xor": {
+  "3": "3cbbb76360ed40ce"
+ },
+ "total_nodes": 41473,
+ "max_size": 3,
+ "comparison": {
+  "B_full_equal": true,
+  "B_orbit_num_orbits": 1,
+  "B_orbit_implied_N": {
+   "2": 9216,
+   "3": 32256
+  },
+  "B_orbit_identity_holds": true
+ }
+}

@@ -1,0 +1,27 @@
+k=4 exponents: 0 1 2 3  points at coords: 0 1 2 3
+  profile (5,1^4) N=9 kappa=4  max hyperplane weight=3  => MSRD: YES   M=35  Q+1=33
+  hyperplane weight histogram (projective): w0:8680 w1:18910 w2:5270 w3:965
+k=4 exponents: 0 1 2 3  points at coords: 0 1 2
+  profile (5,1^3) N=8 kappa=4  max hyperplane weight=3  => MSRD: YES   M=34  Q+1=33
+  hyperplane weight histogram (projective): w0:9021 w1:19034 w2:5056 w3:714
+k=4 exponents: 0 1 2 3  points at coords: 1 2 3
+  profile (5,1^3) N=8 kappa=4  max hyperplane weight=3  => MSRD: YES   M=34  Q+1=33
+  hyperplane weight histogram (projective): w0:9021 w1:19034 w2:5056 w3:714
+k=4 exponents: 0 1 2 3  points at coords: 0 1 3
+  profile (5,1^3) N=8 kappa=4  max hyperplane weight=3  => MSRD: YES   M=34  Q+1=33
+  hyperplane weight histogram (projective): w0:9021 w1:19034 w2:5056 w3:714
+k=5 exponents: 0 1 2 3 4  points at coords: 0 1 2 3 4
+  profile (5,1^5) N=10 kappa=5  max hyperplane weight=4  => MSRD: YES   M=36  Q+1=33
+  hyperplane weight histogram (projective): w0:275745 w1:575670 w2:202740 w3:25575 w4:2671
+k=5 exponents: 0 1 2 3 4  points at coords: 0 1 2 3
+  profile (5,1^4) N=9 kappa=4  max hyperplane weight=4  => MSRD: YES   M=35  Q+1=33
+  hyperplane weight histogram (projective): w0:284425 w1:585900 w2:189100 w3:21270 w4:1706
+k=4 exponents: 0 1 2 4  points at coords: 0 1 2 3
+  profile (5,1^4) N=9 kappa=4  max hyperplane weight=3  => MSRD: YES   M=35  Q+1=33
+  hyperplane weight histogram (projective): w0:8680 w1:18910 w2:5270 w3:965
+k=3 exponents: 0 1 2  points at coords: 0 1 2
+  profile (5,1^3) N=8 kappa=3  max hyperplane weight=2  => MSRD: YES   M=34  Q+1=33
+  hyperplane weight histogram (projective): w0:341 w1:465 w2:251
+k=5 exponents: 0 1 2 3 4  points at coords: 0 1 2
+  profile (5,1^3) N=8 kappa=3  max hyperplane weight=4  => MSRD: YES   M=34  Q+1=33
+  hyperplane weight histogram (projective): w0:293446 w1:595913 w2:175122 w3:16928 w4:992

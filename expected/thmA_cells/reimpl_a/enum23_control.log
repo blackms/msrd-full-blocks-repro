@@ -1,0 +1,2 @@
+configurations (v_2,v_3): 262144  MSRD systems found: 0  time 0.7s
+control: generic definition vs vectorised result on 150 random configurations agree: True ; max-weight histogram: {4: 131, 5: 19}

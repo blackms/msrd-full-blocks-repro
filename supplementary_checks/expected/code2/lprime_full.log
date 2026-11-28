@@ -1,0 +1,6 @@
+FULL (q,m)=(2,2): all 16 q-polynomials, all ordered 1-tuples: satisfying H: 12; not of the claimed form: 0; claimed family Q (q-1)! (theta phi(m))^(q-1) = 12; OK  [0.0s]
+FULL (q,m)=(2,3): all 512 q-polynomials, all ordered 1-tuples: satisfying H: 112; not of the claimed form: 0; claimed family Q (q-1)! (theta phi(m))^(q-1) = 112; OK  [0.0s]
+FULL (q,m)=(3,2): all 81 q-polynomials, all ordered 2-tuples: satisfying H: 288; not of the claimed form: 0; claimed family Q (q-1)! (theta phi(m))^(q-1) = 288; OK  [0.0s]
+FULL (q,m)=(4,2): all 256 q-polynomials, all ordered 3-tuples: satisfying H: 12000; not of the claimed form: 0; claimed family Q (q-1)! (theta phi(m))^(q-1) = 12000; OK  [0.1s]
+FULL (q,m)=(2,4): all 65536 q-polynomials, all ordered 1-tuples: satisfying H: 480; not of the claimed form: 0; claimed family Q (q-1)! (theta phi(m))^(q-1) = 480; OK  [0.3s]
+FULL (q,m)=(3,3): all 19683 q-polynomials, all ordered 2-tuples: satisfying H: 36504; not of the claimed form: 0; claimed family Q (q-1)! (theta phi(m))^(q-1) = 36504; OK  [6.7s]

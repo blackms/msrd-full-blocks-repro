@@ -1,0 +1,20 @@
+=== F_27, q = 3, m = 3, t = q-1 = 2 blocks, N = 6, k = 2: codes <1 + eta X^k, X, ..., X^(k-1)>, Lambda = F_q^*
+  theta = q^1: eta = 0 (LRS) is MSRD [control]; eta != 0: 26 values, MSRD for 0 of them
+  theta = q^2: eta = 0 (LRS) is MSRD [control]; eta != 0: 26 values, MSRD for 0 of them
+=== F_27, q = 3, m = 3, t = q-1 = 2 blocks, N = 6, k = 4: codes <1 + eta X^k, X, ..., X^(k-1)>, Lambda = F_q^*
+  theta = q^1: eta = 0 (LRS) is MSRD [control]; eta != 0: 26 values, MSRD for 0 of them
+  theta = q^2: eta = 0 (LRS) is MSRD [control]; eta != 0: 26 values, MSRD for 0 of them
+=== F_16, q = 4, m = 2, t = q-1 = 3 blocks, N = 6, k = 3: codes <1 + eta X^k, X, ..., X^(k-1)>, Lambda = F_q^*
+  theta = q^1: eta = 0 (LRS) is MSRD [control]; eta != 0: 15 values, MSRD for 0 of them
+=== F_64, q = 4, m = 3, t = q-1 = 3 blocks, N = 9, k = 2: codes <1 + eta X^k, X, ..., X^(k-1)>, Lambda = F_q^*
+  theta = q^1: eta = 0 (LRS) is MSRD [control]; eta != 0: 63 values, MSRD for 0 of them
+  theta = q^2: eta = 0 (LRS) is MSRD [control]; eta != 0: 63 values, MSRD for 0 of them
+=== F_64, q = 4, m = 3, t = q-1 = 3 blocks, N = 9, k = 7: codes <1 + eta X^k, X, ..., X^(k-1)>, Lambda = F_q^*
+  theta = q^1: eta = 0 (LRS) is MSRD [control]; eta != 0: 63 values, MSRD for 0 of them
+  theta = q^2: eta = 0 (LRS) is MSRD [control]; eta != 0: 63 values, MSRD for 0 of them
+=== F_81, q = 3, m = 4, t = q-1 = 2 blocks, N = 8, k = 2: codes <1 + eta X^k, X, ..., X^(k-1)>, Lambda = F_q^*
+  theta = q^1: eta = 0 (LRS) is MSRD [control]; eta != 0: 80 values, MSRD for 0 of them
+  theta = q^3: eta = 0 (LRS) is MSRD [control]; eta != 0: 80 values, MSRD for 0 of them
+=== F_25, q = 5, m = 2, t = q-1 = 4 blocks, N = 8, k = 3: codes <1 + eta X^k, X, ..., X^(k-1)>, Lambda = F_q^*
+  theta = q^1: eta = 0 (LRS) is MSRD [control]; eta != 0: 24 values, MSRD for 0 of them
+<root>/.venv/bin/python code/twisted.py  0.12s user 0.00s system 99% cpu 0.121 total

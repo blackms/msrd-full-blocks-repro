@@ -1,0 +1,5 @@
+# field F_32 = F_2[w]/(w^5 = 1*w^0 + 1*w^2), q = 2, m = 5, elements printed as logs of w (Z = zero)
+# file ../out/sys_f32_k4.txt: k = 4, t = 5, profile (5,1,1,1,1), N = 9
+projective points swept: 33825
+weight distribution (number of non-zero codewords): 6: 29915 7: 163370 8: 586210 9: 269080
+minimum sum-rank distance d = 6, Singleton N-k+1 = 6, MSRD: YES

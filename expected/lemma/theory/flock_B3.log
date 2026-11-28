@@ -1,0 +1,2 @@
+[B] q=2, m=6: scattered g with g(1)=1: 2 (distinct point sets through 1: 1); partitions of F^* into 1 scattered rank-6 sets: 1; all = norm classes with every representation monomial x^(q^s), gcd(s,m)=1: True; exponents s representing N=1: [1, 5]; time 9.4s
+exit 124

@@ -1,0 +1,3 @@
+# field F_16807 = F_7[w]/(w^5 = 3*w^0 + 1*w^1), q = 7, m = 5, elements printed as logs of w (Z = zero)
+# mono5: two monomial blocks, dimension 5, points on coordinates 2,3,4; ghosts 0,1
+# list entries 112, joined 16, (candidate,support) pairs surviving 4e6 random hyperplanes: 13, passing all supports {0,1,p,p'} (sampling only!): 0

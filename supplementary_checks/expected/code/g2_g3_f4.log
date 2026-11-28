@@ -1,0 +1,16 @@
+blocks modulo block scalars: 21 of rank 1, 231 of rank 2
+first block [0, 1, 4, 5]: systems found: 96
+first block [0, 1, 2, 3]: systems found: 0
+PART 1. MSRD systems of dimension 3 over F_4 containing a block of rank 2 (multisets of blocks mod block scalars):
+  profile (2, 1)  N = 3  kappa = 0  systems: 16
+  profile (2, 1, 1)  N = 4  kappa = 1  systems: 48
+  profile (2, 2)  N = 4  kappa = 1  systems: 32
+  profile (2) alone: not a system (a 2-dimensional F_2-space spans at most an F_4-plane); present above: False
+PART 2. (q,m,k) = (2,2,3)
+  system ({(x^2,x^2,x)}, <e1>, <e2>): spans F^3: True, max hyperplane weight = 2  => MSRD: True
+  code [(2,1,1),3]: minimum sum-rank distance over the 63 non-zero codewords = 2, Singleton N-k+1 = 2
+  MSRD systems with profile (2,1,1) in dimension 3 over F_4 with the rank-2 block F_2 e1 + F_2 e2 (points as F_2-lines, unordered): 432
+  exponent pairs (h_1,h_2) mod 2 of the monomial normal form, by number of systems: {((1, 1),): 432}
+  number of ghost points per system: {1: 432}
+  => normal form exists for every system, with h_1 = h_2 = 1 (the only unit mod 2): the exponents are NOT distinct
+<root>/.venv/bin/python code/g2_g3_f4.py  0.50s user 0.00s system 99% cpu 0.503 total

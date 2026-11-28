@@ -1,0 +1,10 @@
+q = 2, m = 5, Q + 1 = 33
+profile | k | N | kappa | M(n) | lambda_{kappa-2} | Q+1+lambda | attained
+(5, 1, 1, 1) | 4 | 8 | 4 | 34 | 2 | 35 | not attained (slack 1)
+(5, 1, 1, 1, 1) | 4 | 9 | 4 | 35 | 2 | 35 | EQUALITY
+(5, 1, 1, 1, 1) | 5 | 9 | 4 | 35 | 2 | 35 | EQUALITY
+(5, 1, 1, 1, 1, 1) | 5 | 10 | 5 | 36 | 3 | 36 | EQUALITY
+G_4 with 3 points: N = 8, max hyperplane weight = 3, d = 5, Singleton N-k+1 = 5, MSRD: True
+G_4 with 4 points: N = 9, max hyperplane weight = 3, d = 6, Singleton N-k+1 = 6, MSRD: True
+G_5 with 5 points: N = 10, max hyperplane weight = 4, d = 6, Singleton = 6, MSRD: True
+<root>/.venv/bin/python code/a1_cor610.py full  23.63s user 0.05s system 99% cpu 23.683 total

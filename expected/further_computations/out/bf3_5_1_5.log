@@ -1,0 +1,31 @@
+# field F_3125 = F_5[w]/(w^5 = 2*w^0 + 1*w^1), q = 5, m = 5, elements printed as logs of w (Z = zero)
+# bf mode 3: b = w^nu fixed, a over F^*, all hyperplanes, definition-level weights
+BFSOL s1=4 t1=2 s2=4 t2=2 loga=26 nu_b=1
+BFSOL s1=2 t1=1 s2=2 t2=1 loga=6 nu_b=1
+BFSOL s1=1 t1=3 s2=1 t2=3 loga=126 nu_b=1
+BFSOL s1=3 t1=4 s2=3 t2=4 loga=626 nu_b=1
+BFSOL s1=4 t1=1 s2=4 t2=1 loga=2499 nu_b=1
+BFSOL s1=3 t1=2 s2=3 t2=2 loga=2999 nu_b=1
+BFSOL s1=2 t1=3 s2=2 t2=3 loga=3099 nu_b=1
+BFSOL s1=1 t1=4 s2=1 t2=4 loga=3119 nu_b=1
+BFSOL s1=1 t1=2 s2=1 t2=2 loga=521 nu_b=2
+BFSOL s1=2 t1=4 s2=2 t2=4 loga=721 nu_b=2
+BFSOL s1=3 t1=1 s2=3 t2=1 loga=843 nu_b=2
+BFSOL s1=4 t1=3 s2=4 t2=3 loga=1043 nu_b=2
+BFSOL s1=4 t1=1 s2=4 t2=1 loga=1874 nu_b=2
+BFSOL s1=1 t1=2 s2=1 t2=2 loga=2083 nu_b=2
+BFSOL s1=2 t1=4 s2=2 t2=4 loga=2283 nu_b=2
+BFSOL s1=3 t1=1 s2=3 t2=1 loga=2405 nu_b=2
+BFSOL s1=4 t1=3 s2=4 t2=3 loga=2605 nu_b=2
+BFSOL s1=3 t1=2 s2=3 t2=2 loga=2874 nu_b=2
+BFSOL s1=2 t1=3 s2=2 t2=3 loga=3074 nu_b=2
+BFSOL s1=1 t1=4 s2=1 t2=4 loga=3114 nu_b=2
+BFSOL s1=2 t1=1 s2=2 t2=1 loga=18 nu_b=3
+BFSOL s1=4 t1=2 s2=4 t2=2 loga=78 nu_b=3
+BFSOL s1=1 t1=3 s2=1 t2=3 loga=378 nu_b=3
+BFSOL s1=4 t1=1 s2=4 t2=1 loga=1249 nu_b=3
+BFSOL s1=3 t1=4 s2=3 t2=4 loga=1878 nu_b=3
+BFSOL s1=3 t1=2 s2=3 t2=2 loga=2749 nu_b=3
+BFSOL s1=2 t1=3 s2=2 t2=3 loga=3049 nu_b=3
+BFSOL s1=1 t1=4 s2=1 t2=4 loga=3109 nu_b=3
+# candidates 1012176, solutions 28

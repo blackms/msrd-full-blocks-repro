@@ -1,0 +1,151 @@
+# field F_16807 = F_7[w]/(w^5 = 3*w^0 + 1*w^1), q = 7, m = 5, elements printed as logs of w (Z = zero)
+SOL s1=1 t1=2 s2=1 t2=2 nu=1 logb=8 normclass_b=2
+SOL s1=1 t1=2 s2=1 t2=2 nu=2 logb=16 normclass_b=4
+SOL s1=1 t1=2 s2=1 t2=2 nu=4 logb=32 normclass_b=2
+SOL s1=1 t1=2 s2=1 t2=2 nu=5 logb=40 normclass_b=4
+SOL s1=1 t1=3 s2=1 t2=3 nu=2 logb=5716 normclass_b=4
+SOL s1=1 t1=3 s2=1 t2=3 nu=2 logb=14119 normclass_b=1
+SOL s1=1 t1=3 s2=1 t2=3 nu=4 logb=3029 normclass_b=5
+SOL s1=1 t1=3 s2=1 t2=3 nu=4 logb=11432 normclass_b=2
+SOL s1=1 t1=4 s2=1 t2=4 nu=1 logb=14405 normclass_b=5
+SOL s1=1 t1=4 s2=1 t2=4 nu=2 logb=12004 normclass_b=4
+SOL s1=1 t1=4 s2=1 t2=4 nu=3 logb=9603 normclass_b=3
+SOL s1=1 t1=4 s2=1 t2=4 nu=4 logb=7202 normclass_b=2
+SOL s1=1 t1=4 s2=1 t2=4 nu=5 logb=4801 normclass_b=1
+SOL s1=2 t1=1 s2=2 t2=1 nu=2 logb=2101 normclass_b=1
+SOL s1=2 t1=1 s2=2 t2=1 nu=2 logb=10504 normclass_b=4
+SOL s1=2 t1=1 s2=2 t2=1 nu=4 logb=4202 normclass_b=2
+SOL s1=2 t1=1 s2=2 t2=1 nu=4 logb=12605 normclass_b=5
+SOL s1=2 t1=3 s2=2 t2=3 nu=1 logb=16463 normclass_b=5
+SOL s1=2 t1=3 s2=2 t2=3 nu=2 logb=16120 normclass_b=4
+SOL s1=2 t1=3 s2=2 t2=3 nu=3 logb=15777 normclass_b=3
+SOL s1=2 t1=3 s2=2 t2=3 nu=4 logb=15434 normclass_b=2
+SOL s1=2 t1=3 s2=2 t2=3 nu=5 logb=15091 normclass_b=1
+SOL s1=2 t1=4 s2=2 t2=4 nu=1 logb=50 normclass_b=2
+SOL s1=2 t1=4 s2=2 t2=4 nu=2 logb=100 normclass_b=4
+SOL s1=2 t1=4 s2=2 t2=4 nu=4 logb=200 normclass_b=2
+SOL s1=2 t1=4 s2=2 t2=4 nu=5 logb=250 normclass_b=4
+SOL s1=3 t1=1 s2=3 t2=1 nu=1 logb=344 normclass_b=2
+SOL s1=3 t1=1 s2=3 t2=1 nu=2 logb=688 normclass_b=4
+SOL s1=3 t1=1 s2=3 t2=1 nu=4 logb=1376 normclass_b=2
+SOL s1=3 t1=1 s2=3 t2=1 nu=5 logb=1720 normclass_b=4
+SOL s1=3 t1=2 s2=3 t2=2 nu=1 logb=16757 normclass_b=5
+SOL s1=3 t1=2 s2=3 t2=2 nu=2 logb=16708 normclass_b=4
+SOL s1=3 t1=2 s2=3 t2=2 nu=3 logb=16659 normclass_b=3
+SOL s1=3 t1=2 s2=3 t2=2 nu=4 logb=16610 normclass_b=2
+SOL s1=3 t1=2 s2=3 t2=2 nu=5 logb=16561 normclass_b=1
+SOL s1=3 t1=4 s2=3 t2=4 nu=2 logb=6304 normclass_b=4
+SOL s1=3 t1=4 s2=3 t2=4 nu=2 logb=14707 normclass_b=1
+SOL s1=3 t1=4 s2=3 t2=4 nu=4 logb=4205 normclass_b=5
+SOL s1=3 t1=4 s2=3 t2=4 nu=4 logb=12608 normclass_b=2
+SOL s1=4 t1=1 s2=4 t2=1 nu=1 logb=16799 normclass_b=5
+SOL s1=4 t1=1 s2=4 t2=1 nu=2 logb=16792 normclass_b=4
+SOL s1=4 t1=1 s2=4 t2=1 nu=3 logb=16785 normclass_b=3
+SOL s1=4 t1=1 s2=4 t2=1 nu=4 logb=16778 normclass_b=2
+SOL s1=4 t1=1 s2=4 t2=1 nu=5 logb=16771 normclass_b=1
+SOL s1=4 t1=2 s2=4 t2=2 nu=2 logb=2689 normclass_b=1
+SOL s1=4 t1=2 s2=4 t2=2 nu=2 logb=11092 normclass_b=4
+SOL s1=4 t1=2 s2=4 t2=2 nu=4 logb=5378 normclass_b=2
+SOL s1=4 t1=2 s2=4 t2=2 nu=4 logb=13781 normclass_b=5
+SOL s1=4 t1=3 s2=4 t2=3 nu=1 logb=2402 normclass_b=2
+SOL s1=4 t1=3 s2=4 t2=3 nu=2 logb=4804 normclass_b=4
+SOL s1=4 t1=3 s2=4 t2=3 nu=4 logb=9608 normclass_b=2
+SOL s1=4 t1=3 s2=4 t2=3 nu=5 logb=12010 normclass_b=4
+# step 1: dimension-3 pairs: candidates 10083600, solutions 52
+CERT st=(2,3) st'=(2,3) a=16 b=5716 zero=16806 lambda=(6794,6452,0)
+CERT st=(2,3) st'=(2,3) a=16 b=14119 zero=16806 lambda=(6333,1059,0)
+CERT st=(2,3) st'=(2,3) a=32 b=3029 zero=16806 lambda=(6301,14836,0)
+CERT st=(2,3) st'=(2,3) a=32 b=11432 zero=16806 lambda=(6333,1059,0)
+CERT st=(2,4) st'=(2,4) a=8 b=14405 zero=16806 lambda=(14570,9750,0)
+CERT st=(2,4) st'=(2,4) a=16 b=12004 zero=16806 lambda=(11107,15450,0)
+CERT st=(2,4) st'=(2,4) a=32 b=7202 zero=16806 lambda=(16427,2706,0)
+CERT st=(2,4) st'=(2,4) a=40 b=4801 zero=16806 lambda=(3166,16758,0)
+CERT st=(3,2) st'=(3,2) a=5716 b=16 zero=16806 lambda=(6452,6794,0)
+CERT st=(3,2) st'=(3,2) a=14119 b=16 zero=16806 lambda=(1059,6333,0)
+CERT st=(3,2) st'=(3,2) a=3029 b=32 zero=16806 lambda=(14836,6301,0)
+CERT st=(3,2) st'=(3,2) a=11432 b=32 zero=16806 lambda=(1059,6333,0)
+CERT st=(3,4) st'=(3,4) a=5716 b=12004 zero=16806 lambda=(11460,14899,0)
+CERT st=(3,4) st'=(3,4) a=14119 b=12004 zero=16806 lambda=(10212,8722,0)
+CERT st=(3,4) st'=(3,4) a=3029 b=7202 zero=16806 lambda=(2904,4304,0)
+CERT st=(3,4) st'=(3,4) a=11432 b=7202 zero=16806 lambda=(14760,3485,0)
+CERT st=(4,2) st'=(4,2) a=14405 b=8 zero=16806 lambda=(9750,14570,0)
+CERT st=(4,2) st'=(4,2) a=12004 b=16 zero=16806 lambda=(15450,11107,0)
+CERT st=(4,2) st'=(4,2) a=7202 b=32 zero=16806 lambda=(2706,16427,0)
+CERT st=(4,2) st'=(4,2) a=4801 b=40 zero=16806 lambda=(16758,3166,0)
+CERT st=(4,3) st'=(4,3) a=12004 b=5716 zero=16806 lambda=(14899,11460,0)
+CERT st=(4,3) st'=(4,3) a=12004 b=14119 zero=16806 lambda=(8722,10212,0)
+CERT st=(4,3) st'=(4,3) a=7202 b=3029 zero=16806 lambda=(4304,2904,0)
+CERT st=(4,3) st'=(4,3) a=7202 b=11432 zero=16806 lambda=(3485,14760,0)
+CERT st=(1,3) st'=(1,3) a=2101 b=16120 zero=16806 lambda=(336,5692,0)
+CERT st=(1,3) st'=(1,3) a=10504 b=16120 zero=16806 lambda=(9492,3211,0)
+CERT st=(1,3) st'=(1,3) a=4202 b=15434 zero=16806 lambda=(14670,12017,0)
+CERT st=(1,3) st'=(1,3) a=12605 b=15434 zero=16806 lambda=(15780,128,0)
+CERT st=(1,4) st'=(1,4) a=2101 b=100 zero=16806 lambda=(5865,6249,0)
+CERT st=(1,4) st'=(1,4) a=10504 b=100 zero=16806 lambda=(6170,10430,0)
+CERT st=(1,4) st'=(1,4) a=4202 b=200 zero=16806 lambda=(5865,6249,0)
+CERT st=(1,4) st'=(1,4) a=12605 b=200 zero=16806 lambda=(10066,6049,0)
+CERT st=(3,1) st'=(3,1) a=16120 b=2101 zero=16806 lambda=(5692,336,0)
+CERT st=(3,1) st'=(3,1) a=16120 b=10504 zero=16806 lambda=(3211,9492,0)
+CERT st=(3,1) st'=(3,1) a=15434 b=4202 zero=16806 lambda=(12017,14670,0)
+CERT st=(3,1) st'=(3,1) a=15434 b=12605 zero=16806 lambda=(128,15780,0)
+CERT st=(3,4) st'=(3,4) a=16463 b=50 zero=16806 lambda=(2904,4304,0)
+CERT st=(3,4) st'=(3,4) a=16120 b=100 zero=16806 lambda=(11460,14899,0)
+CERT st=(3,4) st'=(3,4) a=15434 b=200 zero=16806 lambda=(14760,3485,0)
+CERT st=(3,4) st'=(3,4) a=15091 b=250 zero=16806 lambda=(10212,8722,0)
+CERT st=(4,1) st'=(4,1) a=100 b=2101 zero=16806 lambda=(6249,5865,0)
+CERT st=(4,1) st'=(4,1) a=100 b=10504 zero=16806 lambda=(10430,6170,0)
+CERT st=(4,1) st'=(4,1) a=200 b=4202 zero=16806 lambda=(6249,5865,0)
+CERT st=(4,1) st'=(4,1) a=200 b=12605 zero=16806 lambda=(6049,10066,0)
+CERT st=(4,3) st'=(4,3) a=50 b=16463 zero=16806 lambda=(4304,2904,0)
+CERT st=(4,3) st'=(4,3) a=100 b=16120 zero=16806 lambda=(14899,11460,0)
+CERT st=(4,3) st'=(4,3) a=200 b=15434 zero=16806 lambda=(3485,14760,0)
+CERT st=(4,3) st'=(4,3) a=250 b=15091 zero=16806 lambda=(8722,10212,0)
+CERT st=(1,2) st'=(1,2) a=344 b=16757 zero=16806 lambda=(1376,8958,0)
+CERT st=(1,2) st'=(1,2) a=688 b=16708 zero=16806 lambda=(451,9864,0)
+CERT st=(1,2) st'=(1,2) a=1376 b=16610 zero=16806 lambda=(2123,16224,0)
+CERT st=(1,2) st'=(1,2) a=1720 b=16561 zero=16806 lambda=(11020,3792,0)
+CERT st=(1,4) st'=(1,4) a=688 b=6304 zero=16806 lambda=(6170,10430,0)
+CERT st=(1,4) st'=(1,4) a=688 b=14707 zero=16806 lambda=(5865,6249,0)
+CERT st=(1,4) st'=(1,4) a=1376 b=4205 zero=16806 lambda=(4489,2044,0)
+CERT st=(1,4) st'=(1,4) a=1376 b=12608 zero=16806 lambda=(5865,6249,0)
+CERT st=(2,1) st'=(2,1) a=16757 b=344 zero=16806 lambda=(8958,1376,0)
+CERT st=(2,1) st'=(2,1) a=16708 b=688 zero=16806 lambda=(9864,451,0)
+CERT st=(2,1) st'=(2,1) a=16610 b=1376 zero=16806 lambda=(16224,2123,0)
+CERT st=(2,1) st'=(2,1) a=16561 b=1720 zero=16806 lambda=(3792,11020,0)
+CERT st=(2,4) st'=(2,4) a=16708 b=6304 zero=16806 lambda=(11107,15450,0)
+CERT st=(2,4) st'=(2,4) a=16708 b=14707 zero=16806 lambda=(3166,16758,0)
+CERT st=(2,4) st'=(2,4) a=16610 b=4205 zero=16806 lambda=(14570,9750,0)
+CERT st=(2,4) st'=(2,4) a=16610 b=12608 zero=16806 lambda=(16427,2706,0)
+CERT st=(4,1) st'=(4,1) a=6304 b=688 zero=16806 lambda=(10430,6170,0)
+CERT st=(4,1) st'=(4,1) a=14707 b=688 zero=16806 lambda=(6249,5865,0)
+CERT st=(4,1) st'=(4,1) a=4205 b=1376 zero=16806 lambda=(2044,4489,0)
+CERT st=(4,1) st'=(4,1) a=12608 b=1376 zero=16806 lambda=(6249,5865,0)
+CERT st=(4,2) st'=(4,2) a=6304 b=16708 zero=16806 lambda=(15450,11107,0)
+CERT st=(4,2) st'=(4,2) a=14707 b=16708 zero=16806 lambda=(16758,3166,0)
+CERT st=(4,2) st'=(4,2) a=4205 b=16610 zero=16806 lambda=(9750,14570,0)
+CERT st=(4,2) st'=(4,2) a=12608 b=16610 zero=16806 lambda=(2706,16427,0)
+CERT st=(1,2) st'=(1,2) a=16792 b=2689 zero=16806 lambda=(11020,3792,0)
+CERT st=(1,2) st'=(1,2) a=16792 b=11092 zero=16806 lambda=(451,9864,0)
+CERT st=(1,2) st'=(1,2) a=16778 b=5378 zero=16806 lambda=(2123,16224,0)
+CERT st=(1,2) st'=(1,2) a=16778 b=13781 zero=16806 lambda=(1376,8958,0)
+CERT st=(1,3) st'=(1,3) a=16799 b=2402 zero=16806 lambda=(15780,128,0)
+CERT st=(1,3) st'=(1,3) a=16792 b=4804 zero=16806 lambda=(9492,3211,0)
+CERT st=(1,3) st'=(1,3) a=16778 b=9608 zero=16806 lambda=(14670,12017,0)
+CERT st=(1,3) st'=(1,3) a=16771 b=12010 zero=16806 lambda=(336,5692,0)
+CERT st=(2,1) st'=(2,1) a=2689 b=16792 zero=16806 lambda=(3792,11020,0)
+CERT st=(2,1) st'=(2,1) a=11092 b=16792 zero=16806 lambda=(9864,451,0)
+CERT st=(2,1) st'=(2,1) a=5378 b=16778 zero=16806 lambda=(16224,2123,0)
+CERT st=(2,1) st'=(2,1) a=13781 b=16778 zero=16806 lambda=(8958,1376,0)
+CERT st=(2,3) st'=(2,3) a=2689 b=4804 zero=16806 lambda=(6333,1059,0)
+CERT st=(2,3) st'=(2,3) a=11092 b=4804 zero=16806 lambda=(6794,6452,0)
+CERT st=(2,3) st'=(2,3) a=5378 b=9608 zero=16806 lambda=(6333,1059,0)
+CERT st=(2,3) st'=(2,3) a=13781 b=9608 zero=16806 lambda=(9358,8257,0)
+CERT st=(3,1) st'=(3,1) a=2402 b=16799 zero=16806 lambda=(128,15780,0)
+CERT st=(3,1) st'=(3,1) a=4804 b=16792 zero=16806 lambda=(3211,9492,0)
+CERT st=(3,1) st'=(3,1) a=9608 b=16778 zero=16806 lambda=(12017,14670,0)
+CERT st=(3,1) st'=(3,1) a=12010 b=16771 zero=16806 lambda=(5692,336,0)
+CERT st=(3,2) st'=(3,2) a=4804 b=2689 zero=16806 lambda=(1059,6333,0)
+CERT st=(3,2) st'=(3,2) a=4804 b=11092 zero=16806 lambda=(6452,6794,0)
+CERT st=(3,2) st'=(3,2) a=9608 b=5378 zero=16806 lambda=(1059,6333,0)
+CERT st=(3,2) st'=(3,2) a=9608 b=13781 zero=16806 lambda=(8257,9358,0)
+# step 2: joined candidates 96, pairwise-consistent 0; step 3: two-block systems in dimension 4: 0

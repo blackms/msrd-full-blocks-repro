@@ -1,0 +1,6 @@
+q=3, point e_1: lifts phi with (U_1, U_2, U_j) MSRD in dimension 4, j -> count: {1: 0} (of 81)
+q=3, point e_3: lifts phi with (U_1, U_2, U_j) MSRD in dimension 4, j -> count: {1: 0} (of 81)
+q=5, point e_1: lifts phi with (U_1, U_2, U_j) MSRD in dimension 4, j -> count: {1: 60, 2: 0, 3: 0} (of 625)
+q=5, point e_3: lifts phi with (U_1, U_2, U_j) MSRD in dimension 4, j -> count: {1: 60, 2: 0, 3: 0} (of 625)
+q=4, point e_1: lifts phi with (U_1, U_2, U_j) MSRD in dimension 4, j -> count: {1: 0, 2: 0} (of 256)
+q=4, point e_3: lifts phi with (U_1, U_2, U_j) MSRD in dimension 4, j -> count: {1: 0, 2: 0} (of 256)

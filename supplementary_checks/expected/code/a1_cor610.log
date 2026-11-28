@@ -1,0 +1,10 @@
+q = 2, m = 5, Q + 1 = 33
+profile | k | N | kappa | M(n) | lambda_{kappa-2} | Q+1+lambda | attained
+(5, 1, 1, 1) | 4 | 8 | 4 | 34 | 2 | 35 | not attained (slack 1)
+(5, 1, 1, 1, 1) | 4 | 9 | 4 | 35 | 2 | 35 | EQUALITY
+(5, 1, 1, 1, 1) | 5 | 9 | 4 | 35 | 2 | 35 | EQUALITY
+(5, 1, 1, 1, 1, 1) | 5 | 10 | 5 | 36 | 3 | 36 | EQUALITY
+G_4 with 3 points: N = 8, max hyperplane weight = 3, d = 5, Singleton N-k+1 = 5, MSRD: True
+G_4 with 4 points: N = 9, max hyperplane weight = 3, d = 6, Singleton N-k+1 = 6, MSRD: True
+hyperplane-weight histogram of (5,1^4), k = 4: [(0, 8680), (1, 18910), (2, 5270), (3, 965)] ; codeword weight distribution 31 * (hyperplanes of weight N - w): [(6, 29915), (7, 163370), (8, 586210), (9, 269080)]
+<root>/.venv/bin/python code/a1_cor610.py  1.69s user 0.00s system 99% cpu 1.692 total

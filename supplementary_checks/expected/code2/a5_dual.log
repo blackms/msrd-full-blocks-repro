@@ -1,0 +1,28 @@
+TEST A: full blocks (V_i = K), t = q-1 blocks, random c_i with distinct norms, random bases; all generators sigma; all 1<=k<=n-1
+  (q,m)=(2,3) n=3: dual == LRS_(n-k)(sigma,1/c,gamma) with full-rank gamma in 4/4 cases; dim of gamma-space [1]; controls with non-zero solution space: [same sigma, c]: k in [1, 2]; [sigma^-1, 1/c]: k in [1, 2]; [sigma^-1, c]: k in [1, 2]
+  (q,m)=(3,2) n=4: dual == LRS_(n-k)(sigma,1/c,gamma) with full-rank gamma in 3/3 cases; dim of gamma-space [1]; controls with non-zero solution space: [same sigma, c]: k in [1, 3]; [sigma^-1, 1/c]: k in [1, 2, 3]; [sigma^-1, c]: k in [1, 3]
+  (q,m)=(3,3) n=6: dual == LRS_(n-k)(sigma,1/c,gamma) with full-rank gamma in 10/10 cases; dim of gamma-space [1]; controls with non-zero solution space: [same sigma, c]: k in [1, 5]; [sigma^-1, 1/c]: k in [1, 5]; [sigma^-1, c]: k in [1, 5]
+  (q,m)=(4,2) n=6: dual == LRS_(n-k)(sigma,1/c,gamma) with full-rank gamma in 5/5 cases; dim of gamma-space [1]; controls with non-zero solution space: [same sigma, c]: k in [1, 5]; [sigma^-1, 1/c]: k in [1, 2, 3, 4, 5]; [sigma^-1, c]: k in [1, 5]
+  (q,m)=(4,3) n=9: dual == LRS_(n-k)(sigma,1/c,gamma) with full-rank gamma in 16/16 cases; dim of gamma-space [1]; controls with non-zero solution space: [same sigma, c]: k in [1, 8]; [sigma^-1, 1/c]: k in [1, 8]; [sigma^-1, c]: k in [1, 8]
+  (q,m)=(5,2) n=8: dual == LRS_(n-k)(sigma,1/c,gamma) with full-rank gamma in 7/7 cases; dim of gamma-space [1]; controls with non-zero solution space: [same sigma, c]: k in [1, 7]; [sigma^-1, 1/c]: k in [1, 2, 3, 4, 5, 6, 7]; [sigma^-1, c]: k in [1, 7]
+  (q,m)=(2,5) n=5: dual == LRS_(n-k)(sigma,1/c,gamma) with full-rank gamma in 16/16 cases; dim of gamma-space [1]; controls with non-zero solution space: [same sigma, c]: k in [1, 2, 3, 4]; [sigma^-1, 1/c]: k in [1, 2, 3, 4]; [sigma^-1, c]: k in [1, 2, 3, 4]
+  (q,m)=(3,4) n=8: dual == LRS_(n-k)(sigma,1/c,gamma) with full-rank gamma in 14/14 cases; dim of gamma-space [1]; controls with non-zero solution space: [same sigma, c]: k in [1, 7]; [sigma^-1, 1/c]: k in [1, 7]; [sigma^-1, c]: k in [1, 7]
+TEST B: mixed ranks (V_i proper F_q-subspaces allowed), fewer blocks
+  (q,m)=(3,3) ranks [3, 2]: 8/8; dim of gamma-space [1]
+  (q,m)=(3,3) ranks [2, 1]: 4/4; dim of gamma-space [1]
+  (q,m)=(4,3) ranks [3, 2, 1]: 10/10; dim of gamma-space [1]
+  (q,m)=(5,2) ranks [2, 1, 2, 1]: 5/5; dim of gamma-space [1]
+  (q,m)=(3,4) ranks [4, 2]: 10/10; dim of gamma-space [1]
+  (q,m)=(4,2) ranks [2, 1, 1]: 3/3; dim of gamma-space [1]
+TEST C: Cor. F.1.  U_s = ({(delta_n x^{q^{s(n)}}, x)})_n, N(delta_n) = n; C_s its code (dimension 2, n = (q-1)m);
+        D_s = standard dual (dimension n-2).  D_s is an LRS code up to equivalence  <=>  exists sigma' (generator),
+        a'' (one representative per norm class suffices: block scalars move a'' inside its class), an assignment of
+        norms to blocks, and gamma with full-rank blocks such that D'^b(gamma) in D_s for b < n-2 (K-linear system).
+  (q,m)=(3,3) s=(1,1): (sigma', norm assignment) pairs tried 4; LRS presentations of the dual of dimension n-2: 4 [(1, (1, 2), 1), (1, (2, 1), 1), (2, (1, 2), 1), (2, (2, 1), 1)]
+  (q,m)=(3,3) s=(2,2): (sigma', norm assignment) pairs tried 4; LRS presentations of the dual of dimension n-2: 4 [(1, (1, 2), 1), (1, (2, 1), 1), (2, (1, 2), 1), (2, (2, 1), 1)]
+  (q,m)=(3,3) s=(1,2): (sigma', norm assignment) pairs tried 4; LRS presentations of the dual of dimension n-2: 0 []
+  (q,m)=(3,3) s=(2,1): (sigma', norm assignment) pairs tried 4; LRS presentations of the dual of dimension n-2: 0 []
+  (q,m)=(3,4) s=(1,1): (sigma', norm assignment) pairs tried 4; LRS presentations of the dual of dimension n-2: 1 [(1, (2, 1), 1)]
+  (q,m)=(3,4) s=(1,3): (sigma', norm assignment) pairs tried 4; LRS presentations of the dual of dimension n-2: 0 []
+  (q,m)=(2,3) s=(1): (sigma', norm assignment) pairs tried 2; LRS presentations of the dual of dimension n-2: 2 [(1, (1,), 1), (2, (1,), 1)]
+  (q,m)=(2,3) s=(2): (sigma', norm assignment) pairs tried 2; LRS presentations of the dual of dimension n-2: 2 [(1, (1,), 1), (2, (1,), 1)]

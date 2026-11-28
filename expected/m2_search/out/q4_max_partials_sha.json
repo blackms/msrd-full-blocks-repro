@@ -1,0 +1,10 @@
+{
+ "q": 4,
+ "size": 3,
+ "runA_count": 32256,
+ "runA_sha256": "e9cbe6e511890e6bd4dd4eade78c140d46135908042a91885c034a23079eef48",
+ "runB_count": 32256,
+ "runB_sha256": "e9cbe6e511890e6bd4dd4eade78c140d46135908042a91885c034a23079eef48",
+ "equal": true,
+ "list_file": "../out/q4_maximal_partials_through_B1.txt"
+}

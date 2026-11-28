@@ -1,0 +1,9 @@
+# field F_2187 = F_3[w]/(w^7 = 2*w^0 + 1*w^2), q = 3, m = 7, elements printed as logs of w (Z = zero)
+# bf mode 3: b = w^nu fixed, a over F^*, all hyperplanes, definition-level weights
+BFSOL s1=6 t1=1 s2=6 t2=1 loga=1457 nu_b=1
+BFSOL s1=5 t1=2 s2=5 t2=2 loga=1943 nu_b=1
+BFSOL s1=4 t1=3 s2=4 t2=3 loga=2105 nu_b=1
+BFSOL s1=2 t1=5 s2=2 t2=5 loga=2177 nu_b=1
+BFSOL s1=3 t1=4 s2=3 t2=4 loga=2159 nu_b=1
+BFSOL s1=1 t1=6 s2=1 t2=6 loga=2183 nu_b=1
+# candidates 983700, solutions 6

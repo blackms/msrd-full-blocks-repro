@@ -1,0 +1,17 @@
+{
+ "3": {
+  "random_nodes_checked": 40,
+  "root_checked": true,
+  "all_equal": true
+ },
+ "4": {
+  "random_nodes_checked": 12,
+  "root_checked": true,
+  "all_equal": true
+ },
+ "5": {
+  "random_nodes_checked": 3,
+  "root_checked": true,
+  "all_equal": true
+ }
+}

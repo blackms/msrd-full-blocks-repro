@@ -1,0 +1,9 @@
+# field F_19683 = F_3[w]/(w^9 = 2*w^0 + 1*w^1 + 1*w^2 + 1*w^3), q = 3, m = 9, elements printed as logs of w (Z = zero)
+SOL s1=1 t1=8 s2=1 t2=8 nu=1 logb=13121 normclass_b=1
+SOL s1=2 t1=7 s2=2 t2=7 nu=1 logb=17495 normclass_b=1
+SOL s1=4 t1=5 s2=4 t2=5 nu=1 logb=19439 normclass_b=1
+SOL s1=5 t1=4 s2=5 t2=4 nu=1 logb=19601 normclass_b=1
+SOL s1=7 t1=2 s2=7 t2=2 nu=1 logb=19673 normclass_b=1
+SOL s1=8 t1=1 s2=8 t2=1 nu=1 logb=19679 normclass_b=1
+# step 1: dimension-3 pairs: candidates 8856900, solutions 6
+# step 2: joined candidates 0, pairwise-consistent 0; step 3: two-block systems in dimension 4: 0

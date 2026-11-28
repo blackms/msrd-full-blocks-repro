@@ -1,0 +1,5 @@
+# s1=1 s2=1 nu=1: |L| = 2, pairs tested 4, pairs with all F_c in L: 2
+# s1=1 s2=2 nu=1: |L| = 0, pairs tested 0, pairs with all F_c in L: 0
+# s1=2 s2=1 nu=1: |L| = 0, pairs tested 0, pairs with all F_c in L: 0
+# s1=2 s2=2 nu=1: |L| = 2, pairs tested 4, pairs with all F_c in L: 2
+# two full blocks + rank-2 block in dimension 4 over F_27: 0 systems in normal form

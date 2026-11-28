@@ -1,0 +1,10 @@
+field F_2^6: x^6 = -(1,1,0,0,0,0) [low coefficients c_0..c_{m-1}]
+(q,m,k) = (2,6,3), Q = 64, classes of F^*/F_q^* = 63, normalisation = 1
+candidates with zero x-coefficient: 1073741823; scattered (set S): 126
+scattered q-polynomials in all (set S~ = S + F x): 8064
+first-block polynomials f_1 examined: 2
+pairs (f_1,g_1) with all F_q-combinations scattered: 124
+candidate systems after the value-set conditions on f, g: 124
+candidates passing the pruning on all F_q-directions (given the complete test): 124
+MSRD systems (complete test on all hyperplanes): 0
+OMP_NUM_THREADS=3 ./code/thmA_k3 2 6 1  109.27s user 0.00s system 291% cpu 37.478 total
